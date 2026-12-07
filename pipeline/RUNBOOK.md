@@ -1,0 +1,50 @@
+# Daily reels runbook: 3 trending tech/business reels a day for Instagram @tech_with_pratyush ("Tech Gyan")
+
+Everything needed is in this folder (branch `claude/project-thread-rhlvw2` of nikhil9verma/reel-uploads).
+Work in a fresh dir per day: `days/YYYY-MM-DD/NN-slug/` (NN continues from the last number used in `days/`).
+
+## 0. Preconditions (stop and report if any fails; never fall back to another voice)
+- `GEMINI_API_KEY` is set. Never print it, write it to a file, or commit it.
+- `curl -s -o /dev/null -w "%{http_code}" https://generativelanguage.googleapis.com/v1beta/models` gives 403/200 (not a proxy refusal).
+- Buffer connector works: org `6b12a072654fc6c3b16b2589`, channel `6b13fd008541f09ecb54e91d` (tech_with_pratyush). NEVER post to anime.history.reels.
+- `pip install -q numpy requests pillow` if missing. ffmpeg, node and Playwright Chromium are preinstalled.
+
+## 1. Pick 3 topics (different from each other and from used-topics.md)
+- Search news from the last 48 h (Firecrawl search, sources news, tbs qdr:d / qdr:w): India tech, Indian startups, global AI/Big Tech, gadgets, telecom, fintech, cybersecurity, business rivalries.
+- Mix: at least one India-specific story when a strong one exists, one rivalry/conflict story, one "how it works" explainer hook.
+- Prefer stories with a clear conflict, a twist and a number. Skip politics-heavy, tragedy, rumours and anything with only one source.
+
+## 2. Fact-check
+- Every claim in the voiceover needs 2 independent reputable sources (Reuters, Bloomberg, CNBC, BBC, The Hindu, Mint, ET, Business Standard, company blog/filing). Read the pages, not just snippets.
+- Unconfirmed numbers are said as "reported" and get an on-screen note (`note()`), e.g. "as reported by the WSJ; not confirmed".
+- No invented quotes. Paraphrase unless the exact words are in a source.
+- Dates: say the date ("On December fourth"), not "this week", so the reel ages well.
+
+## 3. Write the reel (simple, conversational, Indian-English audience)
+`lines.json` = 9-11 lines, 135-155 words total (about 45-58 s). One line = one scene. Each line: {"text", "dir"} where dir is a short acting note (emotion, pace, emphasis). Write numbers as words in text ("fifty billion").
+Retention rules:
+- Line 1 (first 2 s) = hook with an open loop: a shocking number, a contradiction, or "you use this every day". No intro, no "hey guys".
+- Conflict by line 2-3, stakes for the viewer ("your UPI", "your phone bill").
+- A pattern interrupt every 3-5 s: new scene, new number, host cut-in, question.
+- "Here's the twist." at about 60-70%. Payoff last line echoes the hook.
+- Never more than 2 info scenes in a row without a visual change; host appears in hook, twist and payoff.
+Also write `package.md`: 3 hook options, final VO script, scene table (timestamp | VO | visual | animation | on-screen text), caption (2-3 short lines + a question to drive comments + "Follow @tech_with_pratyush for daily tech stories") with exactly 5 hashtags, sources (links), and flags for anything uncertain.
+
+## 4. Visuals: `scenes.js`
+- Copy the structure of `days/2026-12-07/*/scenes.js`: `buildScenes()` fills `A` with word anchors via `at('word', n, afterIndex)` and calls `buildFromLines([fn...],[hostFlags])` (one function per line).
+- Helpers: studio, photoHost(poses idle/explain/explainWide/point/shock/shrug/fist; exprs happy/serious/surprised/smirk/excited/suspicious), headline, label, bigText, note, bubble, padlock, lineChart, counter, glassPanel, phone, chip, paper, server-like custom drawings, tick, cross, stopwatch, bgStudio, bgDark, dust, shake, inAt, scaled, pop. Draw any prop yourself on canvas; no brand logos, real people or copied characters (write the brand name as text instead).
+- Layout: headline at top (y 260-300); props between y 450 and 1420; captions are drawn automatically around y 1450-1650, keep that band clear; footnotes at y ~440.
+- Run `tools/preview.sh days/<date>/<reel>` and LOOK at the contact sheet. Fix overlaps, empty scenes, text off-screen.
+
+## 5. Build
+`tools/build_reel.sh days/<date>/<reel> <reel>.mp4 music/<track>.mp3 key1,key2,key3` (keys = A anchors that get a bass thump: hook word, twist, payoff). Rotate music tracks (Circuit, Energizing, Funky Energy Loop, Sciencenet Theme, Elevate Inspirate).
+Then `python3 tools/asr_verify.py days/<date>/<reel>/lines.json ~/b/<reel>`; for a flagged line delete `~/b/<reel>/lines/NN.wav` and rerun build_reel.sh (cached lines are kept). A safety-block error: reword that line.
+Check the MP4: 1080x1920, 40-62 s, extract 3 frames with ffmpeg and look at them.
+Render takes ~4 min per reel; build reels in parallel in the background if time is short.
+
+## 6. Host and post
+- Copy MP4s to `tech-with-pratyush/YYYY-MM-DD-<slug>.mp4` in the repo root, commit, push to this session's branch, then use the commit-SHA raw URL: `https://raw.githubusercontent.com/nikhil9verma/reel-uploads/<sha>/tech-with-pratyush/<file>` (branch URLs 404 for a while). `curl -sI` it: expect 200 and video/mp4 or octet-stream.
+- Buffer: `list_posts` for the channel first; scheduled posts must stay at most 10 (free plan). Then `create_post` per reel: channelId above, schedulingType automatic, mode customScheduled, dueAt today in IST (+05:30) at about 13:07, 18:13 and 21:04 (if a time has passed, use the next free slot that day or next morning), assets video url, text = caption + hashtags, metadata.instagram: type reel, shouldShareToFeed true, isAiGenerated true.
+
+## 7. Record
+- Append the 3 topics to `used-topics.md`; write `days/<date>/report.md` (topics, Buffer post ids and times, sources, flags, any problem). Commit and push.

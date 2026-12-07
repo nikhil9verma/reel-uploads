@@ -1,0 +1,13 @@
+# Topics already used on tech_with_pratyush (never repeat; append each day)
+- Intel vs AMD rivalry
+- AI ate the RAM / why phones cost more
+- Starlink stuck in India (posted 2026-12-07)
+- 10-minute delivery war
+- Digital arrest scam
+- How UPI works
+- Dark stores
+- PhonePe vs Google Pay
+- Nokia's fall and 5G comeback
+- 2026-12-07: AI found cracks in internet encryption (NSA warning, OpenAI+Anthropic "calm down")
+- 2026-12-07: YouTube stops subscription payouts for fully AI songs
+- 2026-12-07: WSJ OpenAI revenue report knocks Kospi 5%

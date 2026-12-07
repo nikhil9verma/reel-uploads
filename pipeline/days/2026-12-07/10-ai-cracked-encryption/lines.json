@@ -1,0 +1,12 @@
+[
+{"text":"Every padlock on the internet sits on one maths problem. And this week, AI found cracks in it.","dir":"urgent and intriguing, like revealing a secret"},
+{"text":"Multiplying two huge prime numbers is easy. Splitting the answer back apart is insanely hard.","dir":"clear explainer, emphasise 'easy' then 'insanely hard'"},
+{"text":"That one-way maths guards your bank app, your UPI and your chats.","dir":"serious and personal"},
+{"text":"On December second, America's NSA said AI companies had found new weaknesses in some of it.","dir":"news-anchor firm, building tension"},
+{"text":"Cloudflare's boss said, assume anything using RSA could be affected. Crypto prices fell.","dir":"dramatic, faster, rising alarm"},
+{"text":"So OpenAI and Anthropic put out a joint message. Calm down.","dir":"wry, slight smile on 'Calm down'"},
+{"text":"Here's the twist. AI didn't create these weaknesses. They were in the maths all along.","dir":"hushed reveal, then slow and amazed"},
+{"text":"They say it's not an immediate threat, and they're keeping the method secret.","dir":"reassuring but firm"},
+{"text":"The fix already exists. Post-quantum cryptography. New locks, built on different maths.","dir":"confident, energetic, punchy"},
+{"text":"So your padlock isn't broken today. But the race to change every lock on the internet just began.","dir":"warm, then dramatic finish, slow on the last words"}
+]

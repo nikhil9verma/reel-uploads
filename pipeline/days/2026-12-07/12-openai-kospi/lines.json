@@ -1,0 +1,11 @@
+[
+{"text":"One newspaper report about one company knocked five percent off South Korea's stock market in a day.","dir":"dramatic, unbelieving, punchy"},
+{"text":"The Wall Street Journal reported OpenAI's sales were running at about fifty billion dollars a year.","dir":"news-anchor firm"},
+{"text":"Sounds huge. But that's nearly twenty percent below its own target, and barely up in two months.","dir":"quick 'Sounds huge', then serious and pointed"},
+{"text":"Why would Korea care? Samsung and SK Hynix make the memory chips inside AI servers.","dir":"curious question, then confident answer"},
+{"text":"And OpenAI has signed computing deals worth about seven hundred and fifty billion dollars through 2030.","dir":"slow and heavy on the number"},
+{"text":"So on Friday, the Kospi fell five percent. Samsung and SK Hynix lost over six. SoftBank wiped out a fifteen percent gain.","dir":"fast and dramatic, like market crash commentary"},
+{"text":"Here's the twist. OpenAI hasn't confirmed that number. And a similar scare in April faded.","dir":"hushed reveal then measured"},
+{"text":"But it shows how much of the AI boom rests on a few customers paying their bills.","dir":"serious, emphasise 'a few customers'"},
+{"text":"So when one AI company has a slow month, markets across the world feel it.","dir":"firm payoff, slow on the last words"}
+]

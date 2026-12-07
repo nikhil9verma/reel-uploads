@@ -1,0 +1,18 @@
+function drawScene(sc,t,target){const prev=ctx;ctx=target;ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.clearRect(0,0,W,H);ctx.save();sc.fn(t,sc.a,sc.b);ctx.restore();ctx=prev;}
+const XF=0.45;
+window.renderAt=function(t){ctx=mainCtx;ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,W,H);ctx.globalAlpha=1;ctx.filter='none';
+  let i=S.findIndex(s=>t>=s.a&&t<s.b);if(i<0)i=S.length-1;const sc=S[i];
+  const nb=S[i+1],pv=S[i-1];let mix=null;
+  if(nb&&t>nb.a-XF/2)mix=[sc,nb,(t-(nb.a-XF/2))/XF];else if(pv&&t<sc.a+XF/2)mix=[pv,sc,(t-(sc.a-XF/2))/XF];
+  if(!mix){drawScene(sc,t,bufA.getContext('2d'));ctx.drawImage(bufA,0,0);}
+  else{const [A,B,q]=mix;const p=eIO(q);drawScene(A,t,bufA.getContext('2d'));drawScene(B,t,bufB.getContext('2d'));
+    ctx.save();ctx.translate(W/2,H/2);ctx.scale(1+p*0.06,1+p*0.06);ctx.translate(-W/2,-H/2);ctx.filter=`blur(${p*10}px)`;ctx.drawImage(bufA,0,0);ctx.restore();
+    ctx.save();ctx.globalAlpha=p;ctx.translate(W/2,H/2);ctx.scale(1.06-p*0.06,1.06-p*0.06);ctx.translate(-W/2,-H/2);ctx.filter=`blur(${(1-p)*10}px)`;ctx.drawImage(bufB,0,0);ctx.restore();ctx.filter='none';}
+  ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;
+  // vignette
+  const v=ctx.createRadialGradient(W/2,H/2,700,W/2,H/2,1250);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,0.28)');ctx.fillStyle=v;ctx.fillRect(0,0,W,H);
+  // fade to loop
+  if(t>TOTAL-0.35){ctx.fillStyle=`rgba(255,233,214,${prog(t,TOTAL-.35,.35)*0})`;}
+  captions(t);
+};
+</script><script src="host2d.js"></script><script src="photohost.js"></script></body></html>
