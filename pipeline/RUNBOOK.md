@@ -3,8 +3,12 @@
 Everything needed is in this folder (branch `claude/project-thread-rhlvw2` of nikhil9verma/reel-uploads).
 Work in a fresh dir per day: `days/YYYY-MM-DD/NN-slug/` (NN continues from the last number used in `days/`).
 
+## Fixed voice (standing rule from nikhi, 2026-12-07)
+Every reel uses the same voice style and character as the posted Starlink reel: Gemini 3.8 Flash TTS, prebuilt voice **Orus** (firm), one call per line with a short emotion/pace direction in "dir" (curious on questions, hushed on the twist, confident payoff). Do not change the voice, model or style until nikhi says so.
+
 ## 0. Preconditions (stop and report if any fails; never fall back to another voice)
 - `GEMINI_API_KEY` is set. Never print it, write it to a file, or commit it.
+  If it is NOT set in the cloud: record the voice on nikhi's laptop instead (it has a working key). From a project thread, call start_remote_control with folder `C:\Users\nikhi\OneDrive\Documents\reels-automation` and ask it to download tools/gemini_tts.py and each reel's lines.json from this branch, run `python gemini_tts.py lines.json out/<reel> Orus` per reel, and push `out/<reel>/lines/*.wav` to `pipeline/days/<date>/<reel>/lines/` on this branch. Then copy those WAVs into `~/b/<reel>/lines/` and run build_reel.sh as usual (cached lines need no key).
 - `curl -s -o /dev/null -w "%{http_code}" https://generativelanguage.googleapis.com/v1beta/models` gives 403/200 (not a proxy refusal).
 - Buffer connector works: org `6b12a072654fc6c3b16b2589`, channel `6b13fd008541f09ecb54e91d` (tech_with_pratyush). NEVER post to anime.history.reels.
 - `pip install -q numpy requests pillow` if missing. ffmpeg, node and Playwright Chromium are preinstalled.
