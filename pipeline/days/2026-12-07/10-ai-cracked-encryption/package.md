@@ -1,7 +1,7 @@
 # Reel 10: AI found cracks in the internet's locks
 
 ## Hooks (first 2 s)
-1. Every padlock on the internet sits on one maths problem. And this week, AI found cracks in it. (used)
+1. Every padlock on the internet sits on one maths problem. And now, AI has found cracks in it. (used)
 2. OpenAI and Anthropic just told the whole internet: calm down.
 3. The lock on your bank app depends on maths that just showed a crack.
 
@@ -14,8 +14,8 @@
 | 2 | Multiplying two primes... insanely hard | 7,919 x 6,661 = 52,748,459 on dark | numbers pop, tick, then scrambling ??? | MULTIPLY: EASY -> SPLIT IT: HARD; NOW TRY 600 DIGITS BACKWARDS |
 | 3 | guards your bank app, UPI, chats | phone with 3 locked app tiles | tiles pop on each word | ONE-WAY MATHS GUARDS YOUR... |
 | 4 | Dec 2, NSA warning | paper notice | red stamp | THE WARNING; NEW WEAKNESSES |
-| 5 | Cloudflare boss... crypto fell | red alert, quote bubble, cracked lock, falling chart | flash + shake | PANIC; CRYPTO PRICES FELL |
-| 6 | OpenAI and Anthropic... calm down | host + two name bubbles | bubbles pop | JOINT STATEMENT; "CALM DOWN" |
+| 5 | Cloudflare boss... crypto fell | red alert, paraphrase bubble, cracked lock, falling chart | flash + shake | PANIC; CRYPTO PRICES FELL |
+| 6 | OpenAI and Anthropic... calm down | host + two name bubbles | bubbles pop | JOINT STATEMENT; CALM DOWN |
 | 7 | Twist: weaknesses always in the maths | host, AI chip crossed, n = p x q card | pop-ins | THE TWIST |
 | 8 | not immediate, method secret | vault dial spinning | spin | NOT AN IMMEDIATE THREAT; METHOD: KEPT SECRET |
 | 9 | post-quantum, different maths | lattice grid + new teal lock | grid fades in, lock glows | THE FIX EXISTS -> POST-QUANTUM |

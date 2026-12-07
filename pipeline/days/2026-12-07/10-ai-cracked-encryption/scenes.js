@@ -20,13 +20,13 @@ function sNSA(t,a,b){bgStudio('#F5F5F4','#D6D3D1');inAt(t,a+.05,p=>scaled(540,96
   inAt(t,A.weak-.1,p=>{ctx.save();ctx.translate(540,1080);ctx.rotate(-.12);ctx.scale(p,p);ctx.strokeStyle=C.red;ctx.lineWidth=10;rr(-300,-70,600,140,16);ctx.stroke();ctx.font='68px Anton';ctx.fillStyle=C.red;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('NEW WEAKNESSES',0,5);ctx.restore();});
   headline(t,'THE WARNING',a+.05,{y:300,col:C.red,size:110});}
 function sAlarm(t,a,b){bgDark();const fl=.5+.5*Math.sin(t*12);ctx.fillStyle=`rgba(255,59,78,${.18*fl})`;ctx.fillRect(0,0,W,H);
-  inAt(t,a+.1,p=>bubble(540,640,760,200,'"Assume anything\nusing RSA..."',{size:54,a:clamp(p)}));
+  inAt(t,a+.1,p=>bubble(540,640,760,200,'Cloudflare boss:\nRSA could be affected',{size:54,a:clamp(p)}));
   inAt(t,A.rsa,p=>padlock(540,960,120,{col:C.red,crack:1,open:.4*p,glow:fl}));
-  if(t>A.fell-.4){const pts=[.8,.85,.78,.82,.6,.5,.35,.3,.18];lineChart(170,1130,740,300,pts,prog(t,A.fell-.4,.9),C.red);label(540,1500,'CRYPTO PRICES FELL',{size:52,col:C.red,a:clamp(pop(t,A.fell))});}
+  if(t>A.fell-.4){const pts=[.8,.85,.78,.82,.6,.5,.35,.3,.18];lineChart(170,1080,740,210,pts,prog(t,A.fell-.4,.9),C.red);label(540,1365,'CRYPTO PRICES FELL',{size:52,col:C.red,a:clamp(pop(t,A.fell))});}
   shake(t,A.rsa,.4,8);headline(t,'PANIC',a+.05,{y:300,col:C.red,size:130});}
 function sCalm(t,a,b){studio(t,{zoom:1.05});photoHost(t,{x:760,y:780,sc:1.02,enter:a,poses:[[a,'explain'],[A.calm-.2,'shrug']],exprs:[[a,'serious'],[A.calm,'smirk']]});
   inAt(t,a+.2,p=>bubble(300,700,380,130,'OPENAI',{size:58,a:clamp(p)}));inAt(t,a+.5,p=>bubble(300,900,380,130,'ANTHROPIC',{size:58,col:'#FDE68A',tail:-1,a:clamp(p)}));
-  inAt(t,A.calm-.1,p=>scaled(300,1150,p,()=>label(0,0,'"CALM DOWN"',{size:72,col:'#16A34A'})));
+  inAt(t,A.calm-.1,p=>scaled(300,1150,p,()=>label(0,0,'CALM DOWN',{size:72,col:'#16A34A'})));
   headline(t,'JOINT STATEMENT',a+.05,{y:290,size:100});}
 function sTwist(t,a,b){studio(t,{zoom:1.06,dim:.15});photoHost(t,{x:760,y:770,sc:1.02,enter:a,poses:[[a,'point'],[A.along-.3,'explainWide']],exprs:[[a,'surprised'],[A.along,'serious']]});
   inAt(t,A.didnt-.2,p=>scaled(300,760,p,()=>{chip(0,0,140,C.blue,1);cross(80,-80,44,prog(t,A.didnt,.3));}));
