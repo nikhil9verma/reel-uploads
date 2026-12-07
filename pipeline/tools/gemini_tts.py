@@ -6,7 +6,7 @@ Writes BUILD_DIR/voice_raw.wav, BUILD_DIR/src/words.json, BUILD_DIR/lines/NN.wav
 The key is read from the environment only and never written anywhere."""
 import os, sys, json, base64, re, time, wave, numpy as np, requests
 LINES = json.load(open(sys.argv[1])); OUT = sys.argv[2]; VOICE = sys.argv[3] if len(sys.argv) > 3 else 'Orus'
-KEY = os.environ['GEMINI_API_KEY']
+KEY = os.environ.get('GEMINI_API_KEY', '')  # only needed for lines not yet cached
 MODELS = [m for m in [os.environ.get('GEMINI_TTS_MODEL'), 'gemini-3.8-flash-tts', 'gemini-3.8-flash-tts-preview', 'gemini-2.5-pro-preview-tts'] if m]
 SR = 24000; GAP = 0.32
 os.makedirs(f'{OUT}/lines', exist_ok=True); os.makedirs(f'{OUT}/src', exist_ok=True)
