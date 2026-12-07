@@ -49,7 +49,7 @@ Check the MP4: 1080x1920, 40-62 s, extract 3 frames with ffmpeg and look at them
 Render takes ~4 min per reel; build reels in parallel in the background if time is short.
 
 ## 6. Host and post
-- Copy MP4s to `tech-with-pratyush/YYYY-MM-DD-<slug>.mp4` in the repo root, commit, push to this session's branch, then use the commit-SHA raw URL: `https://raw.githubusercontent.com/nikhil9verma/reel-uploads/<sha>/tech-with-pratyush/<file>` (branch URLs 404 for a while). `curl -sI` it: expect 200 and video/mp4 or octet-stream.
+- Copy MP4s to `tech-with-pratyush/YYYY-MM-DD-<slug>.mp4` in the repo root, commit, push to this session's branch, then use the commit-SHA raw URL: `https://raw.githubusercontent.com/nikhil9verma/reel-uploads/<sha>/tech-with-pratyush/<file>` (branch URLs 404 for a while). `curl -sI` it: expect 200 and video/mp4 or octet-stream (if the proxy blocks raw.githubusercontent.com in this environment, skip the check; Buffer fetches the URL itself).
 - Buffer: `list_posts` for the channel first; scheduled posts must stay at most 10 (free plan). Then `create_post` per reel: channelId above, schedulingType automatic, mode customScheduled, dueAt today in IST (+05:30) at about 18:13, 20:04 and 21:34 IST (if a time has passed, use the next free slot that day or next morning), assets video url, text = caption + hashtags, metadata.instagram: type reel, shouldShareToFeed true, isAiGenerated true.
 
 ## 7. Record
