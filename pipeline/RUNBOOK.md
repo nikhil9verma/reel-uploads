@@ -4,7 +4,7 @@ Everything needed is in this folder (branch `claude/project-thread-rhlvw2` of ni
 Work in a fresh dir per day: `days/YYYY-MM-DD/NN-slug/` (NN continues from the last number used in `days/`).
 
 ## Fixed voice (standing rule from nikhi, 2026-12-07)
-**Quota:** nikhi's Gemini key is on the free tier: 10 TTS requests per day, resetting about 13:30 IST. gemini_tts.py therefore makes ONE request per reel by default (whole script, split at pauses), so 3 reels = 3 requests, leaving ~7 for retakes. Retake a single bad line with `PER_LINE=1` after deleting its lines/NN.wav. Never loop retries. If the quota is exhausted (HTTP 429), stop and report; do not post unvoiced reels.
+**Quota:** nikhi's Gemini key is on the free tier: 10 TTS requests per day, resetting about 13:30 IST. gemini_tts.py therefore makes ONE request per reel by default (whole script, split at pauses), so 3 reels = 3 requests, leaving ~7 for retakes. Retake a single bad line with `PER_LINE=1` after deleting its lines/NN.wav. Never loop retries. Batch mode puts the per-line directions in a DIRECTOR'S NOTES block and reads only the TRANSCRIPT (on 7 Dec the old inline [brackets] prompt was read aloud and wasted 2 requests). After TTS, ALWAYS run asr_verify.py before rendering; if the content is right but lines are mis-split, run tools/resplit_lines.py (free, no request). If the quota is exhausted (HTTP 429), stop and report; do not post unvoiced reels.
 
 Every reel uses the same voice style and character as the posted Starlink reel: Gemini 3.8 Flash TTS, prebuilt voice **Orus** (firm), one call per line with a short emotion/pace direction in "dir" (curious on questions, hushed on the twist, confident payoff). Do not change the voice, model or style until nikhi says so.
 
