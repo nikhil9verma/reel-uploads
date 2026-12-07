@@ -1,9 +1,11 @@
-# Daily reels runbook: 3 trending tech/business reels a day for Instagram @tech_with_pratyush ("Tech Gyan")
+# Daily reels runbook (runs 13:47 IST, after the Gemini quota resets): 3 trending tech/business reels a day for Instagram @tech_with_pratyush ("Tech Gyan")
 
 Everything needed is in this folder (branch `claude/project-thread-rhlvw2` of nikhil9verma/reel-uploads).
 Work in a fresh dir per day: `days/YYYY-MM-DD/NN-slug/` (NN continues from the last number used in `days/`).
 
 ## Fixed voice (standing rule from nikhi, 2026-12-07)
+**Quota:** nikhi's Gemini key is on the free tier: 10 TTS requests per day, resetting about 13:30 IST. gemini_tts.py therefore makes ONE request per reel by default (whole script, split at pauses), so 3 reels = 3 requests, leaving ~7 for retakes. Retake a single bad line with `PER_LINE=1` after deleting its lines/NN.wav. Never loop retries. If the quota is exhausted (HTTP 429), stop and report; do not post unvoiced reels.
+
 Every reel uses the same voice style and character as the posted Starlink reel: Gemini 3.8 Flash TTS, prebuilt voice **Orus** (firm), one call per line with a short emotion/pace direction in "dir" (curious on questions, hushed on the twist, confident payoff). Do not change the voice, model or style until nikhi says so.
 
 ## 0. Preconditions (stop and report if any fails; never fall back to another voice)
@@ -48,7 +50,7 @@ Render takes ~4 min per reel; build reels in parallel in the background if time 
 
 ## 6. Host and post
 - Copy MP4s to `tech-with-pratyush/YYYY-MM-DD-<slug>.mp4` in the repo root, commit, push to this session's branch, then use the commit-SHA raw URL: `https://raw.githubusercontent.com/nikhil9verma/reel-uploads/<sha>/tech-with-pratyush/<file>` (branch URLs 404 for a while). `curl -sI` it: expect 200 and video/mp4 or octet-stream.
-- Buffer: `list_posts` for the channel first; scheduled posts must stay at most 10 (free plan). Then `create_post` per reel: channelId above, schedulingType automatic, mode customScheduled, dueAt today in IST (+05:30) at about 13:07, 18:13 and 21:04 (if a time has passed, use the next free slot that day or next morning), assets video url, text = caption + hashtags, metadata.instagram: type reel, shouldShareToFeed true, isAiGenerated true.
+- Buffer: `list_posts` for the channel first; scheduled posts must stay at most 10 (free plan). Then `create_post` per reel: channelId above, schedulingType automatic, mode customScheduled, dueAt today in IST (+05:30) at about 18:13, 20:04 and 21:34 IST (if a time has passed, use the next free slot that day or next morning), assets video url, text = caption + hashtags, metadata.instagram: type reel, shouldShareToFeed true, isAiGenerated true.
 
 ## 7. Record
 - Append the 3 topics to `used-topics.md`; write `days/<date>/report.md` (topics, Buffer post ids and times, sources, flags, any problem). Commit and push.

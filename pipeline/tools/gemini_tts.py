@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Voice a reel with Gemini TTS, one API call per script line.
 usage: GEMINI_API_KEY=... python3 gemini_tts.py lines.json BUILD_DIR [voice=Orus]
+Default: ONE request per reel (free tier = 10 requests/day), split into lines at pauses.
+PER_LINE=1: one request per line (better acting control, costs ~10 requests). To retake one line, delete lines/NN.wav and run with PER_LINE=1.
 lines.json: [{"text": "...", "dir": "delivery direction"}]
 Writes BUILD_DIR/voice_raw.wav, BUILD_DIR/src/words.json, BUILD_DIR/lines/NN.wav (cached; delete one to redo it).
 The key is read from the environment only and never written anywhere."""
@@ -50,6 +52,24 @@ def word_times(a, t0, words, li):
     if len(vidx) < 2: vidx = np.arange(len(a))
     pos = lambda f: vidx[min(len(vidx) - 1, int(f * (len(vidx) - 1)))] / SR
     return [[x, round(t0 + pos(cum[i]), 3), round(t0 + pos(cum[i] + (cum[i + 1] - cum[i]) * .8), 3), li] for i, x in enumerate(words)]
+def batch_split():
+    """one API call for the whole reel (free tier allows ~10 requests/day), then cut into lines at the longest pauses"""
+    script = '\n'.join(f"[{L.get('dir','natural')}] {L['text']}" for L in LINES)
+    a = synth(script, "read each line with the delivery in its square brackets (never say the brackets aloud), and leave a clear one-second pause between lines")
+    env = np.convolve(np.abs(a), np.ones(int(.03 * SR)) / int(.03 * SR), 'same') < 0.01
+    gaps, i = [], 0
+    while i < len(env):
+        if env[i]:
+            j = i
+            while j < len(env) and env[j]: j += 1
+            if i > 0 and j < len(env): gaps.append((j - i, (i + j) // 2))
+            i = j
+        else: i += 1
+    cuts = sorted(c for _, c in sorted(gaps, reverse=True)[:len(LINES) - 1])
+    if len(cuts) < len(LINES) - 1: raise SystemExit('could not find a pause between every line; rerun or use PER_LINE=1')
+    for k, seg in enumerate(np.split(a, cuts)): wwrite(f'{OUT}/lines/{k:02d}.wav', trim(seg))
+if os.environ.get('PER_LINE') != '1' and not all(os.path.exists(f'{OUT}/lines/{i:02d}.wav') for i in range(len(LINES))):
+    batch_split()
 out, words, t = [], [], 0.15
 out.append(np.zeros(int(t * SR)))
 for i, L in enumerate(LINES):
