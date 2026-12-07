@@ -1,0 +1,42 @@
+[
+{
+"text": "This charger costs two hundred rupees. This one costs two thousand. Let's look inside both.",
+"dir": "curious, playful challenge"
+},
+{
+"text": "Every charger has one job. Turn two hundred and thirty volts from your wall into a few safe volts.",
+"dir": "clear explainer"
+},
+{
+"text": "A good one does that with a proper transformer, a fuse and filters.",
+"dir": "confident, brisk list"
+},
+{
+"text": "But the most important part is a gap. Space and insulation between the dangerous side and the side you touch.",
+"dir": "serious, slow on 'a gap'"
+},
+{
+"text": "Inside many cheap fakes, that gap is barely there.",
+"dir": "worried, hushed"
+},
+{
+"text": "Some skip the fuse. Some use a tiny transformer that runs hot.",
+"dir": "concerned, quicker"
+},
+{
+"text": "Here's the twist. If that gap fails, wall voltage can reach the cable in your hand.",
+"dir": "hushed reveal, then urgent"
+},
+{
+"text": "Good chargers also talk to your phone, and only push more power when the phone asks for it.",
+"dir": "reassuring explainer"
+},
+{
+"text": "In India, look for the BIS mark with an R number. You can check it on the BIS Care app.",
+"dir": "helpful, clear"
+},
+{
+"text": "So the extra money isn't just for the brand name. You're paying for a gap that keeps you safe.",
+"dir": "confident payoff, slow on the last words"
+}
+]
