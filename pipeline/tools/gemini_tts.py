@@ -14,8 +14,8 @@ SR = 24000; GAP = 0.32
 os.makedirs(f'{OUT}/lines', exist_ok=True); os.makedirs(f'{OUT}/src', exist_ok=True)
 STYLE = ("You are the narrator of a fast, gripping Instagram tech reel for a young Indian audience. "
          "Speak clear English at a brisk storytelling pace with real emotion.")
-def synth(text, direction):
-    prompt = f"{STYLE} Delivery: {direction}. Say exactly this, nothing else:\n{text}"
+def synth(text, direction, raw=None):
+    prompt = raw or f"{STYLE} Delivery: {direction}. Say exactly this, nothing else:\n{text}"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                   "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
@@ -54,8 +54,13 @@ def word_times(a, t0, words, li):
     return [[x, round(t0 + pos(cum[i]), 3), round(t0 + pos(cum[i] + (cum[i + 1] - cum[i]) * .8), 3), li] for i, x in enumerate(words)]
 def batch_split():
     """one API call for the whole reel (free tier allows ~10 requests/day), then cut into lines at the longest pauses"""
-    script = '\n'.join(f"[{L.get('dir','natural')}] {L['text']}" for L in LINES)
-    a = synth(script, "read each line with the delivery in its square brackets (never say the brackets aloud), and leave a clear one-second pause between lines")
+    # structured prompt: notes are NOT spoken; only the TRANSCRIPT is read (bracketed inline directions were read aloud on 7 Dec)
+    notes = '\n'.join(f"Line {i+1}: {L.get('dir','natural')}" for i, L in enumerate(LINES))
+    script = '\n\n'.join(L['text'] for L in LINES)
+    raw = ("# AUDIO PROFILE\nNarrator of a fast, gripping Instagram tech reel for a young Indian audience. Firm, confident male storyteller.\n\n"
+           "## DIRECTOR'S NOTES (do not read these aloud)\nClear English, brisk storytelling pace, real emotion. Pause about one second between lines.\n"
+           f"{notes}\n\n## TRANSCRIPT (read only this, word for word)\n{script}")
+    a = synth(None, None, raw)
     env = np.convolve(np.abs(a), np.ones(int(.03 * SR)) / int(.03 * SR), 'same') < 0.01
     gaps, i = [], 0
     while i < len(env):
