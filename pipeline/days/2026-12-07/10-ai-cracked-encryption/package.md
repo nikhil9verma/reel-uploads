@@ -1,7 +1,7 @@
 # Reel 10: AI found cracks in the internet's locks
 
 ## Hooks (first 2 s)
-1. Every padlock on the internet sits on one maths problem. And this week, AI found cracks in it. (used)
+1. Every padlock on the internet sits on one maths problem. And now, AI has found cracks in it. (used)
 2. OpenAI and Anthropic just told the whole internet: calm down.
 3. The lock on your bank app depends on maths that just showed a crack.
 
