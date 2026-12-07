@@ -1,0 +1,12 @@
+[
+{"text":"You pay fifty rupees, and a second later a little speaker shouts it out loud. How does it know?","dir":"curious hook, mimic the excitement on 'shouts it out loud'"},
+{"text":"That box isn't connected to your phone. Not even to the shopkeeper's phone.","dir":"surprised, quick"},
+{"text":"Most of them have a SIM card inside, just like your phone, so they stay online all day.","dir":"clear explainer"},
+{"text":"When you hit pay, UPI moves the money from your bank to the shop's bank.","dir":"brisk, simple"},
+{"text":"The moment it lands, the payment company's server fires a tiny message to that box over the mobile network.","dir":"energetic, fast like a signal flying"},
+{"text":"The box reads out the amount, in Hindi, Tamil, Bengali and many more languages.","dir":"warm and proud"},
+{"text":"Here's the twist. Its real job isn't convenience. It's proof.","dir":"hushed reveal, slow on 'proof'"},
+{"text":"A payment screenshot on your phone can be faked. A busy shopkeeper can't check every one.","dir":"serious, a little knowing"},
+{"text":"But the box only speaks when the money has actually arrived. No money, no voice.","dir":"firm and punchy"},
+{"text":"So next time you hear fifty rupees received, that's a server, a SIM and a speaker, all in seconds.","dir":"confident payoff, playful rhythm on server, SIM, speaker"}
+]
