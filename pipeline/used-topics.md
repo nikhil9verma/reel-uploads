@@ -11,3 +11,7 @@
 - 2026-12-07: AI found cracks in internet encryption (NSA warning, OpenAI+Anthropic "calm down")
 - 2026-12-07: YouTube stops subscription payouts for fully AI songs
 - 2026-12-07: WSJ OpenAI revenue report knocks Kospi 5%
+- 2026-12-08: FASTag has no battery (passive RFID backscatter, block list, money moves later)
+- 2026-12-08: Full bars but no internet in a crowd (cell capacity, cells on wheels, Maha Kumbh)
+- 2026-12-08: Stop charging your phone to 100% (Li-ion voltage + heat, 80% limit)
+- (drafts on branch claude/project-thread-n8lqqd, built but NOT posted, awaiting nikhi: QR 3 squares, shop soundbox, Tatkal IRCTC servers, 1 in 4 iPhones made in India, Fogg vs AXE, Rs200 vs Rs2000 charger. Don't remake these as daily topics.)
