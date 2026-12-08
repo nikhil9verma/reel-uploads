@@ -1,0 +1,42 @@
+[
+{
+"text": "Charging your phone to a hundred percent every night? That's slowly shrinking your battery.",
+"dir": "warning tone, punchy"
+},
+{
+"text": "Your phone has a lithium-ion battery. Charging pushes tiny lithium ions from one side to the other.",
+"dir": "friendly clear explainer"
+},
+{
+"text": "The fuller it gets, the higher the voltage, and high voltage stresses the battery.",
+"dir": "rising concern"
+},
+{
+"text": "Sitting at a hundred for hours is one of the hardest things on it.",
+"dir": "serious, slow"
+},
+{
+"text": "Heat makes it worse. Apple says charging above thirty five degrees can permanently cut battery life.",
+"dir": "dramatic, emphasise 'permanently'"
+},
+{
+"text": "And in an Indian summer, a parked car gets far hotter than that.",
+"dir": "relatable, a little amused"
+},
+{
+"text": "Here's the twist. Your phone already knows. That's why it charges fast to eighty, then slows down.",
+"dir": "hushed on 'here's the twist', then knowing"
+},
+{
+"text": "One battery lab estimates a cell kept full at twenty five degrees holds eighty percent after a year. Kept at forty percent, ninety six.",
+"dir": "impressed, clear on the numbers"
+},
+{
+"text": "So switch on battery protection. iPhone, Samsung and Pixel can all stop at eighty.",
+"dir": "helpful tip, upbeat"
+},
+{
+"text": "Stop at eighty, keep it cool, and your battery stays healthy for years longer.",
+"dir": "confident payoff, slow and clear"
+}
+]

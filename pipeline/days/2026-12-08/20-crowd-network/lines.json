@@ -1,0 +1,42 @@
+[
+{
+"text": "Full signal bars, but WhatsApp won't send. Why does the internet die in a crowd?",
+"dir": "frustrated then curious, quick"
+},
+{
+"text": "Your phone doesn't talk to the internet directly. It talks to the nearest cell tower.",
+"dir": "friendly clear explainer"
+},
+{
+"text": "Every tower has limited radio space, split into slices, like lanes on a road.",
+"dir": "calm, visual, paint the picture"
+},
+{
+"text": "On a normal day, only a few phones share those lanes. Smooth ride.",
+"dir": "relaxed, easy"
+},
+{
+"text": "Now pack a stadium with thousands of people, all sending the same six at once.",
+"dir": "rising excitement, faster"
+},
+{
+"text": "Everyone fights for the same lanes. Even asking the tower for a turn eats space.",
+"dir": "tense, a bit dramatic"
+},
+{
+"text": "Here's the twist. Your signal bars only show how loud the tower is, not how crowded it is.",
+"dir": "hushed on 'here's the twist', then knowing"
+},
+{
+"text": "So telecom companies bring extra towers on trucks, called cells on wheels.",
+"dir": "playful on 'cells on wheels'"
+},
+{
+"text": "At the Maha Kumbh, Airtel alone parked seventy eight of them. Jio says it handled four hundred million 5G data requests in one peak day.",
+"dir": "impressed, emphasise the numbers"
+},
+{
+"text": "So next time your bars are full but nothing loads, it's not your phone. It's the crowd.",
+"dir": "confident payoff, slow and clear"
+}
+]

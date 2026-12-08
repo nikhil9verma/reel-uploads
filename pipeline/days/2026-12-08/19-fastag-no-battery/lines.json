@@ -1,0 +1,46 @@
+[
+{
+"text": "The FASTag on your windscreen has no battery. So how does it pay your toll?",
+"dir": "curious and intriguing, lean in on 'no battery'"
+},
+{
+"text": "It's just a tiny chip and an antenna, printed on a sticker.",
+"dir": "casual, a little amused at how simple it is"
+},
+{
+"text": "As your car rolls in, a reader above the lane fires radio waves at it.",
+"dir": "building tension, quicker pace"
+},
+{
+"text": "Those waves carry just enough energy to wake the chip up.",
+"dir": "wonder, slow on 'wake the chip up'"
+},
+{
+"text": "But the chip can't really transmit. It flickers how much of the wave it bounces back, and its number rides home on that echo.",
+"dir": "clever reveal, clear and steady"
+},
+{
+"text": "Here's the twist. The boom opens before any bank says yes.",
+"dir": "hushed on 'here's the twist', then punchy"
+},
+{
+"text": "The plaza just checks a list of blocked tags, updated every few minutes.",
+"dir": "knowing, matter of fact"
+},
+{
+"text": "The money moves after you've left, through NPCI to your bank. Then the SMS arrives.",
+"dir": "friendly explainer, light"
+},
+{
+"text": "India has issued nearly twelve crore FASTags. About one crore toll payments happen every day.",
+"dir": "impressed, emphasise the numbers"
+},
+{
+"text": "Crossing a toll used to take twelve minutes. Now it's around forty seconds.",
+"dir": "contrast, slow then quick"
+},
+{
+"text": "No battery, no signal. Just a bounced radio wave that pays your toll.",
+"dir": "confident payoff, slow and clear"
+}
+]
