@@ -15,3 +15,6 @@
 - 2026-12-08: Full bars but no internet in a crowd (cell capacity, cells on wheels, Maha Kumbh)
 - 2026-12-08: Stop charging your phone to 100% (Li-ion voltage + heat, 80% limit)
 - (drafts on branch claude/project-thread-n8lqqd, built but NOT posted, awaiting nikhi: QR 3 squares, shop soundbox, Tatkal IRCTC servers, 1 in 4 iPhones made in India, Fogg vs AXE, Rs200 vs Rs2000 charger. Don't remake these as daily topics.)
+- 2026-12-09: DRS never saw the ball hit the stumps (Hawk-Eye cameras, triangulation, prediction, umpire's call)
+- 2026-12-09: Is your phone listening to you? (Northeastern 17k-app study, CMG "Active Listening" pitch, ad targeting without your voice)
+- 2026-12-09: The inverter click (changeover relay, DC to AC, <20 ms gap, square vs sine hum)
