@@ -1,0 +1,12 @@
+[
+{"text": "The lights go out, you hear a click, and the fan never stops. What happened in that click?", "dir": "curious and intriguing, quick, lean in on 'click'"},
+{"text": "That inverter box has waited all day for this moment.", "dir": "playful, a little dramatic"},
+{"text": "While the power is on, it charges a twelve volt battery and watches the voltage.", "dir": "calm explainer"},
+{"text": "The moment the voltage drops, a relay flips. That's the click you hear.", "dir": "snappy, punch 'click'"},
+{"text": "But a battery gives DC, steady, in one direction. Your fan needs AC, flipping back and forth fifty times a second.", "dir": "clear contrast, steady pace"},
+{"text": "So tiny switches flip the battery current thousands of times a second, and a transformer lifts twelve volts to two hundred and thirty.", "dir": "fast and impressed"},
+{"text": "Here's the twist. Your fan did lose power. For up to twenty milliseconds.", "dir": "hushed on 'here's the twist', then slow on 'twenty milliseconds'"},
+{"text": "That's about one swing of the AC wave. The spinning blades carry on, so you never notice.", "dir": "warm, a little amazed"},
+{"text": "And if your fan hums on inverter? That's usually a cheap square wave inverter.", "dir": "friendly tip, knowing"},
+{"text": "One click, twenty milliseconds, and your fan never knew the power was gone.", "dir": "confident payoff, slow and clear"}
+]
