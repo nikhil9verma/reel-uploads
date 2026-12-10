@@ -18,3 +18,6 @@
 - 2026-12-09: DRS never saw the ball hit the stumps (Hawk-Eye cameras, triangulation, prediction, umpire's call)
 - 2026-12-09: Is your phone listening to you? (Northeastern 17k-app study, CMG "Active Listening" pitch, ad targeting without your voice)
 - 2026-12-09: The inverter click (changeover relay, DC to AC, <20 ms gap, square vs sine hum)
+- 2026-12-10: Who told your phone the caller's name? (Truecaller crowd-sourcing vs CNAP from 1 Nov 2026, SIM registered name twist)
+- 2026-12-10: How Google Maps knows your road is jammed (phone speeds pooled, history + AI, Berlin 99-phone handcart)
+- 2026-12-10: The dit-dit-dit speaker buzz (GSM 217 Hz TDMA bursts, why 4G/5G made it fade)
