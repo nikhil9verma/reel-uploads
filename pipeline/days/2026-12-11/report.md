@@ -12,5 +12,5 @@ Sources and flags: each reel's package.md. Main flags:
 - 29: not every OTP SMS carries the tag (some apps use Google's SMS User Consent API or other methods); tag and code shown are made up.
 - 30: many newer smart-TV / set-top remotes use Bluetooth for most buttons, so the camera trick may show nothing on those; some front cameras also filter IR.
 
-Buffer: tech_with_pratyush now has 12 scheduled posts listed in the org (9 were already queued, mostly YouTube history reels on other channels); Buffer accepted all three.
+Buffer: the org now lists 12 scheduled posts (the 9 already queued were history reels on other channels); Buffer accepted all three.
 Music: Funky Energy Loop / Elevate Inspirate / Circuit.
