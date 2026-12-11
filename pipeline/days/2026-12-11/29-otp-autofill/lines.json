@@ -1,0 +1,13 @@
+[
+{"text": "Ever noticed a weird code like this at the end of your OTP message? It's not a typo.", "dir": "curious and intriguing, quick"},
+{"text": "It's why your OTP fills itself in. And why other apps can't grab it.", "dir": "conspiratorial, lean in on 'can't grab it'"},
+{"text": "When you log in, the app's server sends a random code to your number.", "dir": "clear explainer, steady pace"},
+{"text": "But on Android, most apps aren't allowed to read your messages.", "dir": "slight problem tone"},
+{"text": "So the server adds an eleven character tag, made from the app's identity.", "dir": "aha moment, stress 'eleven character tag'"},
+{"text": "Google Play services spots the tag, and hands that one message to the matching app. Zero typing.", "dir": "snappy and satisfied, punch 'zero typing'"},
+{"text": "Here's the twist. That tag is the app's fingerprint. Another app has a different tag, so it never sees your message.", "dir": "hushed on 'here's the twist', then confident"},
+{"text": "iPhones suggest the code above your keyboard instead.", "dir": "light, informative"},
+{"text": "But no tag can protect you from one thing. You.", "dir": "slow, serious, pause before 'You'"},
+{"text": "If a caller asks you to read out your OTP, that's the scam. Banks say they never ask for it.", "dir": "firm warning, steady"},
+{"text": "So that weird code isn't junk. It's a lock. Don't open it for strangers.", "dir": "confident payoff, slow and clear"}
+]

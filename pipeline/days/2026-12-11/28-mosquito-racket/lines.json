@@ -1,0 +1,13 @@
+[
+{"text": "That mosquito bat runs on a tiny three volt battery. So where does that killer spark come from?", "dir": "curious and intriguing, quick, punch 'killer spark'"},
+{"text": "Three volts can't even tickle a mosquito. You need over a thousand.", "dir": "playful, stress 'over a thousand'"},
+{"text": "So the handle hides a tiny power plant. A circuit flicks the battery on and off, thousands of times a second.", "dir": "clear explainer, building excitement"},
+{"text": "A small transformer turns that flicker into a few hundred volts.", "dir": "steady, confident"},
+{"text": "Then a ladder of diodes and capacitors stacks it past a thousand.", "dir": "faster, rising energy"},
+{"text": "That charge waits on the net. Middle layer live, outer layers the other side.", "dir": "calm, a little suspenseful"},
+{"text": "A mosquito touches both layers, and tak! The spark goes right through it.", "dir": "storyteller, sharp and loud on 'tak'"},
+{"text": "Here's the twist. Touch that net by mistake, and you just get a sharp sting.", "dir": "hushed on 'here's the twist', then surprised"},
+{"text": "Because the capacitor holds only a tiny charge, and the current is limited to a few milliamps.", "dir": "knowing explainer, slow on 'tiny charge'"},
+{"text": "And on many bats, the outer net keeps your finger away from the live layer.", "dir": "warm, reassuring"},
+{"text": "So that tak isn't magic. It's a three volt battery pretending to be lightning.", "dir": "confident payoff, slow and clear, smile on 'lightning'"}
+]
