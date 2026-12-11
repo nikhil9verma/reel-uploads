@@ -21,3 +21,6 @@
 - 2026-12-10: Who told your phone the caller's name? (Truecaller crowd-sourcing vs CNAP from 1 Nov 2026, SIM registered name twist)
 - 2026-12-10: How Google Maps knows your road is jammed (phone speeds pooled, history + AI, Berlin 99-phone handcart)
 - 2026-12-10: The dit-dit-dit speaker buzz (GSM 217 Hz TDMA bursts, why 4G/5G made it fade)
+- 2026-12-11: How a 3 V mosquito bat makes a 1000+ V spark (oscillator, transformer, diode-capacitor ladder, why it only stings)
+- 2026-12-11: The weird code at the end of your OTP SMS (Android SMS Retriever 11-char app hash, iPhone autofill, never read OTP to callers)
+- 2026-12-11: Your TV remote flashes infrared you can't see (coded flashes, 38 kHz carrier, phone selfie-camera test)
