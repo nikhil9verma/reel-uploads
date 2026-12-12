@@ -24,3 +24,6 @@
 - 2026-12-11: How a 3 V mosquito bat makes a 1000+ V spark (oscillator, transformer, diode-capacitor ladder, why it only stings)
 - 2026-12-11: The weird code at the end of your OTP SMS (Android SMS Retriever 11-char app hash, iPhone autofill, never read OTP to callers)
 - 2026-12-11: Your TV remote flashes infrared you can't see (coded flashes, 38 kHz carrier, phone selfie-camera test)
+- 2026-12-12: How the WhatsApp lock works (public lock / private key, server sees gibberish, backup E2E is opt-in)
+- 2026-12-12: Microwaved food lava outside, cold middle (2.45 GHz, water dipoles, ~1 cm depth, standing-wave hot spots, turntable)
+- 2026-12-12: Why fingerprint sensors fail when wet (capacitive plates, ridges vs air gaps, in-display optical/ultrasonic, template not photo)
