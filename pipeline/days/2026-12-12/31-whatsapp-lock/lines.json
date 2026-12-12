@@ -1,0 +1,13 @@
+[
+{"text": "That little lock in your WhatsApp chat says even WhatsApp can't read your messages. So how?", "dir": "curious and intriguing, quick, lean on 'even WhatsApp'"},
+{"text": "Your message still passes through WhatsApp's servers. So what stops them from peeking?", "dir": "suspicious, a little dramatic"},
+{"text": "When you install WhatsApp, your phone makes two keys. A public lock, and a private key.", "dir": "clear explainer, steady pace, stress 'two keys'"},
+{"text": "The lock gets shared, so anyone can use it. The key never leaves your phone.", "dir": "confident, firm on 'never leaves your phone'"},
+{"text": "When your friend texts you, their phone snaps your lock onto the message.", "dir": "light and visual, a small smile"},
+{"text": "Now the server only carries scrambled gibberish. Without your key, it's useless.", "dir": "satisfied, punch 'useless'"},
+{"text": "Here's the twist. Your chats can still leak, from your own backup.", "dir": "hushed on 'here's the twist', then serious"},
+{"text": "Chat backups on Google Drive or iCloud are not end-to-end encrypted, unless you switch it on.", "dir": "clear warning, steady"},
+{"text": "Go to Settings, Chats, Chat backup, and turn on end-to-end encrypted backup.", "dir": "helpful, slow and clear like giving directions"},
+{"text": "And the lock guards the journey, not your phone. Anyone holding your unlocked phone sees everything.", "dir": "serious, slight pause before 'sees everything'"},
+{"text": "So the lock is real. Just make sure you lock the backup too.", "dir": "confident payoff, warm and slow"}
+]

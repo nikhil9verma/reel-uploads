@@ -1,0 +1,13 @@
+[
+{"text": "Your phone unlocks with one touch, but fails the moment your finger is wet. Why?", "dir": "curious and slightly annoyed, quick"},
+{"text": "Because many fingerprint sensors aren't cameras at all. They measure tiny electric charges.", "dir": "surprising reveal, lean in"},
+{"text": "Your fingertip is covered in tiny ridges and valleys.", "dir": "calm explainer"},
+{"text": "The sensor is a grid of thousands of tiny metal plates. Ridges touch them. Valleys leave a small air gap.", "dir": "clear and steady, slight stress on 'air gap'"},
+{"text": "Each touch changes the charge a little, so the chip draws a map of your ridges.", "dir": "satisfied, building"},
+{"text": "Now add water. It fills the valleys, so ridges and valleys look the same. Map gone.", "dir": "dramatic, punch 'map gone'"},
+{"text": "In-display sensors instead light up your finger and photograph it, or bounce sound off it.", "dir": "quick, informative"},
+{"text": "Here's the twist. Your phone doesn't keep a picture of your fingerprint at all.", "dir": "hushed on 'here's the twist', then surprised"},
+{"text": "It saves only the key points, as math, locked in a secure chip that apps can't open.", "dir": "confident, steady"},
+{"text": "Apple and Google both say this data never leaves your phone.", "dir": "reassuring, firm"},
+{"text": "So dry your finger, and relax. Your phone remembers the pattern, not the picture.", "dir": "warm payoff, slow and clear"}
+]
