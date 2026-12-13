@@ -1,0 +1,42 @@
+[
+{
+"text": "You tick one little box, and Google decides you're human. But it was watching you before you even clicked.",
+"dir": "intriguing and slightly eerie, lean on 'before you even clicked'"
+},
+{
+"text": "The box says I'm not a robot. But any bot can click a box.",
+"dir": "skeptical, quick, a little amused"
+},
+{
+"text": "When the page loads, hidden code quietly checks your browser and how it behaves.",
+"dir": "hushed, like revealing a secret"
+},
+{
+"text": "Google calls it risk analysis. It watches before, during and after your click.",
+"dir": "clear explainer, stress 'before, during and after'"
+},
+{
+"text": "Your Google cookie counts too. A browser Google already knows looks more human.",
+"dir": "knowing, steady"
+},
+{
+"text": "Score high, and one tick is enough. Green check, you're in.",
+"dir": "light and quick, satisfied"
+},
+{
+"text": "Score low, and you get the puzzle. Click every bus. Every traffic light.",
+"dir": "playfully annoyed, slow on 'every traffic light'"
+},
+{
+"text": "Here's the twist. In a twenty sixteen study, a brand new cookie got the one-click pass after just nine days, with zero browsing.",
+"dir": "hushed on 'here's the twist', then surprised, stress 'nine days'"
+},
+{
+"text": "Google has changed it since. Newer versions often skip the box entirely and just score you silently.",
+"dir": "serious, slight pause before 'silently'"
+},
+{
+"text": "So the box was never the test. You were, from the moment the page opened.",
+"dir": "confident payoff, slow and warm"
+}
+]

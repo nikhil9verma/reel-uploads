@@ -1,0 +1,46 @@
+[
+{
+"text": "You bought a twenty thousand M-A-H power bank. Your phone only ever gets about twelve thousand.",
+"dir": "punchy and a little accusing, fast, stress 'twelve thousand'"
+},
+{
+"text": "So where did eight thousand vanish? Nobody stole it. Physics did.",
+"dir": "curious, then a dramatic beat before 'Physics did'"
+},
+{
+"text": "Inside are lithium cells that sit at about three point seven volts.",
+"dir": "clear explainer, steady pace"
+},
+{
+"text": "But your phone's charging port wants five volts or more.",
+"dir": "light contrast, stress 'five volts'"
+},
+{
+"text": "So a tiny circuit boosts the voltage up. Same energy, but at higher volts, the M-A-H number shrinks.",
+"dir": "explaining a trick, slow down on 'the M-A-H number shrinks'"
+},
+{
+"text": "That alone turns twenty thousand into under fifteen thousand.",
+"dir": "matter of fact, punch the numbers"
+},
+{
+"text": "The boost circuit also loses energy as heat. That's why it feels warm.",
+"dir": "knowing, a small smile on 'feels warm'"
+},
+{
+"text": "Here's the twist. The real number is already printed on the back. Look for rated capacity.",
+"dir": "hushed on 'here's the twist', then conspiratorial"
+},
+{
+"text": "On a typical twenty thousand pack, it's only around twelve thousand, at five volts.",
+"dir": "revealing, stress 'only around twelve thousand'"
+},
+{
+"text": "Your phone loses a little more while charging. So a five thousand phone gets nearly three charges, not four.",
+"dir": "clear and practical, stress 'not four'"
+},
+{
+"text": "So check watt hours and rated capacity, not the big number on the front.",
+"dir": "confident payoff, warm and slow"
+}
+]
