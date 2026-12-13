@@ -27,3 +27,6 @@
 - 2026-12-12: How the WhatsApp lock works (public lock / private key, server sees gibberish, backup E2E is opt-in)
 - 2026-12-12: Microwaved food lava outside, cold middle (2.45 GHz, water dipoles, ~1 cm depth, standing-wave hot spots, turntable)
 - 2026-12-12: Why fingerprint sensors fail when wet (capacitive plates, ridges vs air gaps, in-display optical/ultrasonic, template not photo)
+- 2026-12-13: Why a 20,000 mAh power bank gives your phone ~12,000 (3.7 V cells vs 5 V output, boost loss as heat, "rated capacity" on the back)
+- 2026-12-13: How the "I'm not a robot" checkbox knows you're human (reCAPTCHA risk analysis, Google cookie, image puzzle for low scores, 9-day cookie study, v3 silent score)
+- 2026-12-13: Why your screen goes black on calls (IR proximity sensor, reflected light, ~5 cm, ultrasound + AI virtual sensors)
