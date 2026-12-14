@@ -30,3 +30,6 @@
 - 2026-12-13: Why a 20,000 mAh power bank gives your phone ~12,000 (3.7 V cells vs 5 V output, boost loss as heat, "rated capacity" on the back)
 - 2026-12-13: How the "I'm not a robot" checkbox knows you're human (reCAPTCHA risk analysis, Google cookie, image puzzle for low scores, 9-day cookie study, v3 silent score)
 - 2026-12-13: Why your screen goes black on calls (IR proximity sensor, reflected light, ~5 cm, ultrasound + AI virtual sensors)
+- 2026-12-14: How noise-cancelling earbuds silence the bus engine (outside mics, inverted anti-noise wave, inside mic feedback, works best on low steady sounds, ear tip seal for horns)
+- 2026-12-14: Why induction boils a steel pan but beeps at an aluminium kadhai (copper coil, 25-50 kHz AC, magnetic field, eddy currents in iron/steel, magnet test)
+- 2026-12-14: How a camera sends your e-challan with no cop (junction cameras, ANPR/OCR, VAHAN owner lookup, human check, 0 vs O misreads, Rule 167A proof, Parivahan grievance)
