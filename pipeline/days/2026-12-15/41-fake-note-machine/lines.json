@@ -1,0 +1,42 @@
+[
+{
+"text": "The shop's machine is flicking through a stack of five hundreds. Then, beep. It stops on one note.",
+"dir": "tense storyteller hook, quick, pause before 'beep'"
+},
+{
+"text": "To your eyes, that note looks perfect. So what did the machine see?",
+"dir": "curious, intriguing"
+},
+{
+"text": "Three things you can't see. In less than a blink.",
+"dir": "punchy, building suspense"
+},
+{
+"text": "First, ultraviolet light. Ordinary paper has brighteners that glow under it.",
+"dir": "clear explainer"
+},
+{
+"text": "A real rupee note is special cotton paper with no brighteners. So it stays dark. Only the numbers and tiny fibres light up.",
+"dir": "revealing, lean on 'stays dark'"
+},
+{
+"text": "Second, magnets. Parts of a real note use magnetic ink, and a tiny sensor feels it as the note flies past.",
+"dir": "energetic, fast"
+},
+{
+"text": "Third, infrared. Some real inks vanish in infrared light, others stay. A colour photocopy can't copy that pattern.",
+"dir": "clear, a little mysterious"
+},
+{
+"text": "Here's the twist. Under ultraviolet, the fake note is the one that shines brighter.",
+"dir": "hushed on 'here's the twist', then surprised"
+},
+{
+"text": "No single check is perfect. Very worn or taped real notes can also beep. That's why machines stack all three.",
+"dir": "honest, friendly"
+},
+{
+"text": "So that beep isn't the machine counting. It's the machine catching a liar.",
+"dir": "confident payoff, slow on 'catching a liar'"
+}
+]
