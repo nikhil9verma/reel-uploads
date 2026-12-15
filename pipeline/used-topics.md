@@ -33,3 +33,6 @@
 - 2026-12-14: How noise-cancelling earbuds silence the bus engine (outside mics, inverted anti-noise wave, inside mic feedback, works best on low steady sounds, ear tip seal for horns)
 - 2026-12-14: Why induction boils a steel pan but beeps at an aluminium kadhai (copper coil, 25-50 kHz AC, magnetic field, eddy currents in iron/steel, magnet test)
 - 2026-12-14: How a camera sends your e-challan with no cop (junction cameras, ANPR/OCR, VAHAN owner lookup, human check, 0 vs O misreads, Rule 167A proof, Parivahan grievance)
+- 2026-12-15: Why your AC is rated in "tons" (1833 Tuscany ice ship to Calcutta, ton = heat to melt 1 short ton of ice/day = 12,000 BTU/h, AC moves heat, outdoor unit hot air)
+- 2026-12-15: How the shop's note-counting machine catches a fake (UV: real paper has no brighteners so stays dark, fake glows; magnetic ink; infrared ink pattern; worn notes can beep)
+- 2026-12-15: Why your RO pours ~3 glasses down the drain (osmosis reversed by pump, membrane, reject water flushes salts, ~25% recovery vs NGT 60% / BIS 40%, reuse for mopping)
