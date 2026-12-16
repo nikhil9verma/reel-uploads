@@ -36,3 +36,6 @@
 - 2026-12-15: Why your AC is rated in "tons" (1833 Tuscany ice ship to Calcutta, ton = heat to melt 1 short ton of ice/day = 12,000 BTU/h, AC moves heat, outdoor unit hot air)
 - 2026-12-15: How the shop's note-counting machine catches a fake (UV: real paper has no brighteners so stays dark, fake glows; magnetic ink; infrared ink pattern; worn notes can beep)
 - 2026-12-15: Why your RO pours ~3 glasses down the drain (osmosis reversed by pump, membrane, reject water flushes salts, ~25% recovery vs NGT 60% / BIS 40%, reuse for mopping)
+- 2026-12-16: The pressure cooker whistle is not a timer (sealed lid, ~2x pressure, ~120 °C, weight on vent lifts, low flame after first whistle, melting safety plug)
+- 2026-12-16: Why railway tracks sit on stones (ballast spreads load, angular stones interlock, drainage, vibration + tamping; twist: Mumbai-Ahmedabad bullet train uses ballastless J-slab)
+- 2026-12-16: Why WiFi dies in one room (2.4 vs 5 GHz, brick/RCC walls, water, microwave at 2.45 GHz, router high + central + out of kitchen)
