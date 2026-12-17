@@ -1,0 +1,12 @@
+[
+{"text":"The officer stops the belt. On his screen, your bag is glowing orange. That colour just told him something.","dir":"tense, suspenseful hook, slow on 'glowing orange'"},
+{"text":"That machine fires X-rays through your bag, and it does it at two different energies.","dir":"clear, curious explainer"},
+{"text":"Light stuff like cloth and food lets X-rays pass. Heavy metal blocks them.","dir":"simple, brisk"},
+{"text":"By comparing the two energies, the computer guesses what each thing is made of, and paints it a colour.","dir":"impressed, building"},
+{"text":"Orange means organic: clothes, food, paper, most plastics.","dir":"quick list, friendly"},
+{"text":"Blue means metal, like keys, coins and tools. Green is in-between, like aluminium or glass.","dir":"quick, playful"},
+{"text":"Black means so dense the X-rays couldn't get through. That always gets a second look.","dir":"serious, slower"},
+{"text":"Here's the twist. Most explosives are organic too, so they show up orange, just like your laddoos.","dir":"hushed on 'here's the twist', then a smile on 'laddoos'"},
+{"text":"That's why screeners study orange shapes closely, not just shiny metal.","dir":"knowing, confident"},
+{"text":"So that orange glow wasn't trouble. It was the first clue the officer reads.","dir":"confident payoff, relaxed"}
+]
