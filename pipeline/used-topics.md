@@ -39,3 +39,6 @@
 - 2026-12-16: The pressure cooker whistle is not a timer (sealed lid, ~2x pressure, ~120 °C, weight on vent lifts, low flame after first whistle, melting safety plug)
 - 2026-12-16: Why railway tracks sit on stones (ballast spreads load, angular stones interlock, drainage, vibration + tamping; twist: Mumbai-Ahmedabad bullet train uses ballastless J-slab)
 - 2026-12-16: Why WiFi dies in one room (2.4 vs 5 GHz, brick/RCC walls, water, microwave at 2.45 GHz, router high + central + out of kitchen)
+- 2026-12-17: How planes land in Delhi fog (ILS localiser + glide slope beams, CAT IIIB 50 m, autoland; twist: runway, plane AND pilots must be certified, untrained crew = wait/divert/cancel)
+- 2026-12-17: What the colours on the airport X-ray screen mean (dual-energy, orange organic, blue metal, green in-between, black too dense; twist: explosives are organic so orange, like laddoos)
+- 2026-12-17: Why your smartwatch flashes a green light (PPG, blood absorbs green, pulse dips counted; twist: loose strap, movement, tattoos, darker skin; wear snug above wrist bone)
