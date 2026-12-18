@@ -1,0 +1,12 @@
+[
+{"text":"Snow trip to Manali. Your phone says thirty percent, you open the camera, and it just dies.","dir":"dramatic, frustrated storyteller hook, pause before 'and it just dies'"},
+{"text":"Was the battery lying? Not exactly.","dir":"curious, teasing"},
+{"text":"Your phone battery makes power by moving lithium ions through a liquid inside it.","dir":"clear, simple explainer"},
+{"text":"In the cold, that liquid gets sluggish, like ghee in winter. The ions slow down.","dir":"playful on 'ghee in winter', then slow"},
+{"text":"So when the camera suddenly asks for a burst of power, the voltage drops.","dir":"building tension"},
+{"text":"The phone sees that low voltage, thinks the battery is empty, and shuts down to protect itself.","dir":"matter-of-fact, punch 'shuts down'"},
+{"text":"Battery University says a cell that gives full capacity at room temperature may give only about half at minus eighteen.","dir":"serious, precise numbers"},
+{"text":"Here's the twist. The charge isn't gone. Warm the phone up, and most of it comes back.","dir":"hushed on 'here's the twist', then relieved"},
+{"text":"Apple says iPhones are built for zero to thirty-five degrees. So keep your phone in an inner pocket, and don't charge it while it's freezing.","dir":"friendly tip, confident"},
+{"text":"Your battery didn't lie. It just got cold, like you.","dir":"warm, cheeky payoff"}
+]
