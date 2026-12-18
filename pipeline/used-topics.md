@@ -42,3 +42,6 @@
 - 2026-12-17: How planes land in Delhi fog (ILS localiser + glide slope beams, CAT IIIB 50 m, autoland; twist: runway, plane AND pilots must be certified, untrained crew = wait/divert/cancel)
 - 2026-12-17: What the colours on the airport X-ray screen mean (dual-energy, orange organic, blue metal, green in-between, black too dense; twist: explosives are organic so orange, like laddoos)
 - 2026-12-17: Why your smartwatch flashes a green light (PPG, blood absorbs green, pulse dips counted; twist: loose strap, movement, tattoos, darker skin; wear snug above wrist bone)
+- 2026-12-18: How Shazam names a song (2002 UK "2580" dial-in + SMS, spectrogram, loudest peaks = constellation, peak-pair hash codes, noise-robust, matched in order; Apple 2018 ~$400M reported)
+- 2026-12-18: The chai flask inventor never earned from it (Dewar 1892 for liquid gases, conduction/convection/radiation, vacuum gap, silvered walls; twist: no patent, 1904 Thermos glassblowers, Dewar lost in court; neck/lid weak spot)
+- 2026-12-18: Why your phone dies at 30% in the cold (Li-ion ions slow, internal resistance, voltage sag under camera load triggers cut-off, ~50% at -18 °C per BU-502; twist: charge returns when warm; Apple 0-35 °C, don't charge freezing)
