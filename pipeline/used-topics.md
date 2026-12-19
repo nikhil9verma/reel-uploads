@@ -45,3 +45,6 @@
 - 2026-12-18: How Shazam names a song (2002 UK "2580" dial-in + SMS, spectrogram, loudest peaks = constellation, peak-pair hash codes, noise-robust, matched in order; Apple 2018 ~$400M reported)
 - 2026-12-18: The chai flask inventor never earned from it (Dewar 1892 for liquid gases, conduction/convection/radiation, vacuum gap, silvered walls; twist: no patent, 1904 Thermos glassblowers, Dewar lost in court; neck/lid weak spot)
 - 2026-12-18: Why your phone dies at 30% in the cold (Li-ion ions slow, internal resistance, voltage sag under camera load triggers cut-off, ~50% at -18 °C per BU-502; twist: charge returns when warm; Apple 0-35 °C, don't charge freezing)
+- 2026-12-19: Why your ATM PIN has 4 digits (Shepherd-Barron 1965 one minute late, bath + chocolate machine, Enfield 27 June 1967, carbon-14 cheques; encrypting PIN pad + bank security module, ATM never sees your PIN; India HSBC Mumbai 1987)
+- 2026-12-19: The barcode was drawn in sand (Woodland 1948 Miami Morse idea, 500 W bulb, first scan 26 June 1974 gum; laser reflect/absorb, check digit, no price inside; twist: 890 = GS1 India, not made in India)
+- 2026-12-19: Delhi AQI 370 vs 955 (9 Nov CPCB vs AQI.in; beta attenuation vs laser sensors, worst sub-index, 24 h vs 1 h, India caps at 500, apps keep counting, CPCB drops >1000 ug/m3 readings, under review)
