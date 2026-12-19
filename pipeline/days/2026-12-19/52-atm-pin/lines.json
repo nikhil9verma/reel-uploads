@@ -1,0 +1,46 @@
+[
+ {
+  "text": "Your ATM PIN has four digits because, in nineteen sixty five, one woman said: I can't remember six.",
+  "dir": "intriguing storyteller hook, a little playful on 'I can't remember six'"
+ },
+ {
+  "text": "Her husband had reached his bank one minute after it closed.",
+  "dir": "wry, slightly frustrated on 'one minute'"
+ },
+ {
+  "text": "That night, in the bath, he thought: a chocolate machine, but for cash.",
+  "dir": "lightbulb moment, amused"
+ },
+ {
+  "text": "In June nineteen sixty seven, the first cash machine opened in London.",
+  "dir": "grand announcement, then a small smile on 'ten pounds'"
+ },
+ {
+  "text": "No plastic cards. You fed it a paper cheque with a trace of radioactive carbon.",
+  "dir": "surprised, slightly hushed on 'radioactive'"
+ },
+ {
+  "text": "So how does today's ATM check your PIN?",
+  "dir": "curious question, rising"
+ },
+ {
+  "text": "The keypad itself scrambles your PIN into a secret code the moment you type it.",
+  "dir": "clear, confident explainer"
+ },
+ {
+  "text": "That code races to your bank, where a locked security box unscrambles it and says yes or no.",
+  "dir": "quick, building pace"
+ },
+ {
+  "text": "Here's the twist. The ATM's own computer never sees your real PIN. So anyone who asks you for it is a fraud.",
+  "dir": "hushed on 'here's the twist', then firm warning"
+ },
+ {
+  "text": "India's first ATM came in nineteen eighty seven, in Mumbai.",
+  "dir": "proud, matter-of-fact"
+ },
+ {
+  "text": "Four digits, because six were too many. Now cover the keypad when you type them.",
+  "dir": "warm payoff, friendly advice at the end"
+ }
+]

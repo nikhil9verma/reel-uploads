@@ -60,7 +60,7 @@ def batch_split():
     raw = ("# AUDIO PROFILE\nNarrator of a fast, gripping Instagram tech reel for a young Indian audience. Firm, confident male storyteller.\n\n"
            "## DIRECTOR'S NOTES (do not read these aloud)\nClear English, brisk storytelling pace, real emotion. Pause about one second between lines.\n"
            f"{notes}\n\n## TRANSCRIPT (read only this, word for word)\n{script}")
-    a = synth(None, None, raw)
+    a = synth(None, None, raw); wwrite(f"{OUT}/take_raw.wav", a)
     env = np.convolve(np.abs(a), np.ones(int(.03 * SR)) / int(.03 * SR), 'same') < 0.01
     gaps, i = [], 0
     while i < len(env):
