@@ -48,3 +48,6 @@
 - 2026-12-19: Why your ATM PIN has 4 digits (Shepherd-Barron 1965 one minute late, bath + chocolate machine, Enfield 27 June 1967, carbon-14 cheques; encrypting PIN pad + bank security module, ATM never sees your PIN; India HSBC Mumbai 1987)
 - 2026-12-19: The barcode was drawn in sand (Woodland 1948 Miami Morse idea, 500 W bulb, first scan 26 June 1974 gum; laser reflect/absorb, check digit, no price inside; twist: 890 = GS1 India, not made in India)
 - 2026-12-19: Delhi AQI 370 vs 955 (9 Nov CPCB vs AQI.in; beta attenuation vs laser sensors, worst sub-index, 24 h vs 1 h, India caps at 500, apps keep counting, CPCB drops >1000 ug/m3 readings, under review)
+- 2026-12-20: Why every Indian says "Xerox" (Carlson 10-22-38 Astoria, handkerchief-charged plate, 20+ rejections incl. IBM/GE; drum charge, light wipes white areas, toner sticks, hot rollers melt plastic toner = warm copies; Xerox 914 1959)
+- 2026-12-20: LED stumps lit up but NOT OUT (Zing bail battery + microchip, both ends, 1/1000 s, radio to stumps, ~$40k set, daughter's toy; Law 29 complete removal, WPL 2025 rule change, Hundred 2025 final)
+- 2026-12-20: The dripping geyser pipe (storage tank, element, thermostat 50-60 C, stuck thermostat -> expansion/pressure, thermal cut-out, pressure relief valve; few drops while heating normal, never cap it)
