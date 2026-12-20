@@ -1,0 +1,46 @@
+[
+ {
+  "text": "That little pipe on your geyser that keeps dripping? Block it, and your geyser can turn into a pressure bomb.",
+  "dir": "urgent hook, serious on 'pressure bomb'"
+ },
+ {
+  "text": "Every winter, India switches on its geysers. So what's inside yours?",
+  "dir": "curious, inviting"
+ },
+ {
+  "text": "Cold water fills a sealed steel tank, and a heating element works like an immersion rod.",
+  "dir": "clear, friendly explainer"
+ },
+ {
+  "text": "A thermostat cuts the power at the temperature you set, usually fifty to sixty degrees.",
+  "dir": "steady, confident"
+ },
+ {
+  "text": "But what if that thermostat gets stuck?",
+  "dir": "suspicious question, slower"
+ },
+ {
+  "text": "The water keeps heating, expands, and in a sealed tank, pressure keeps climbing.",
+  "dir": "building tension, faster"
+ },
+ {
+  "text": "Backup one: a thermal cut-out kills the power if water gets dangerously hot.",
+  "dir": "relieved, firm"
+ },
+ {
+  "text": "Backup two: the pressure relief valve. Too much pressure, and it opens to let water out.",
+  "dir": "confident, reassuring"
+ },
+ {
+  "text": "Here's the twist. A few drops from that valve while heating is normal. It's doing its job.",
+  "dir": "hushed on 'here's the twist', then surprising reveal"
+ },
+ {
+  "text": "The real danger is people who block it to stop the drip.",
+  "dir": "serious warning"
+ },
+ {
+  "text": "So never plug that pipe. If it leaks nonstop, call a technician. That drip is your safety net.",
+  "dir": "warm, caring payoff, firm on 'never'"
+ }
+]
