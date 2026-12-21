@@ -1,0 +1,46 @@
+[
+ {
+  "text": "Every winter someone at home says: switch off that heater, it's eating the oxygen. Is it?",
+  "dir": "playful, relatable hook, curious on 'is it?'"
+ },
+ {
+  "text": "To use up oxygen, something has to burn, like a candle in a jar.",
+  "dir": "simple explainer, curious"
+ },
+ {
+  "text": "An electric heater burns nothing. Current flows through a wire or rod, and it gets hot.",
+  "dir": "clear, confident"
+ },
+ {
+  "text": "Blower, halogen, oil-filled radiator. Same idea. Electricity in, heat out. Oxygen untouched.",
+  "dir": "rhythmic list, satisfying on 'oxygen untouched'"
+ },
+ {
+  "text": "So why does the room feel so stuffy?",
+  "dir": "curious question, rising"
+ },
+ {
+  "text": "Heating drops the humidity, so your nose and throat dry out.",
+  "dir": "calm explainer"
+ },
+ {
+  "text": "Here's the twist. The heater your family should fear is the one with a flame.",
+  "dir": "hushed, serious on 'here's the twist'"
+ },
+ {
+  "text": "A coal angithi or gas heater in a closed room eats oxygen and makes carbon monoxide.",
+  "dir": "serious, slower, weight on 'carbon monoxide'"
+ },
+ {
+  "text": "You can't see it or smell it. It grabs your blood over two hundred times harder than oxygen.",
+  "dir": "grave, low, deliberate"
+ },
+ {
+  "text": "That's why sleeping people never notice it.",
+  "dir": "quiet and serious"
+ },
+ {
+  "text": "So electric heater? Fine, just keep it away from the bed. Angithi? Never in a closed room.",
+  "dir": "caring, firm payoff"
+ }
+]

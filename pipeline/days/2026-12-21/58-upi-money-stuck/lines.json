@@ -1,0 +1,46 @@
+[
+ {
+  "text": "Five hundred rupees cut from your account. Your friend got nothing. Don't pay again yet.",
+  "dir": "urgent, gripping hook, firm on 'don't pay again'"
+ },
+ {
+  "text": "When you hit pay, your UPI app talks to N P C I, the switch in the middle.",
+  "dir": "clear explainer, brisk"
+ },
+ {
+  "text": "N P C I asks your bank to debit you, then asks your friend's bank to credit them.",
+  "dir": "step by step, confident"
+ },
+ {
+  "text": "Each bank gets just fifteen seconds to reply.",
+  "dir": "punchy, a little tense on 'fifteen seconds'"
+ },
+ {
+  "text": "But what if your friend's bank goes silent? Your money is already out.",
+  "dir": "suspenseful question, worried on 'already out'"
+ },
+ {
+  "text": "That's the pending state. Nobody knows yet if the credit happened.",
+  "dir": "hushed, mysterious"
+ },
+ {
+  "text": "So the system keeps checking, until the banks settle their accounts.",
+  "dir": "calm, reassuring"
+ },
+ {
+  "text": "Here's the twist. If the money can't reach your friend, the R B I says it must come back by the next day.",
+  "dir": "hushed on 'here's the twist', then firm reveal"
+ },
+ {
+  "text": "Late? The bank owes you one hundred rupees for every extra day. Automatically.",
+  "dir": "surprised delight, emphasise 'one hundred rupees'"
+ },
+ {
+  "text": "Paid a shop instead? The deadline is five days.",
+  "dir": "quick aside, clear"
+ },
+ {
+  "text": "So don't pay twice. Wait, check your statement, and if it's late, that hundred a day is yours.",
+  "dir": "warm confident payoff, a smile at the end"
+ }
+]
