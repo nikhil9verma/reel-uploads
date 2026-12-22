@@ -1,0 +1,46 @@
+[
+ {
+  "text": "Touch a live wire with this screwdriver, and electricity runs through your body. On purpose.",
+  "dir": "gripping hook, dramatic, pause before 'on purpose'"
+ },
+ {
+  "text": "It's the line tester, in almost every Indian toolbox. So why don't you get a shock?",
+  "dir": "friendly, then curious question"
+ },
+ {
+  "text": "Electricity only flows in a loop. Out from the wire, and back to the ground.",
+  "dir": "clear explainer, brisk"
+ },
+ {
+  "text": "But this tester touches just one wire. So the missing half of the loop is you.",
+  "dir": "intrigued, hushed reveal on 'is you'"
+ },
+ {
+  "text": "Your finger on the metal cap completes the path. No finger, no glow.",
+  "dir": "punchy, confident"
+ },
+ {
+  "text": "Inside sits a bodyguard. A resistor of about one million ohms.",
+  "dir": "playful on 'bodyguard', emphasise 'one million'"
+ },
+ {
+  "text": "It chokes two hundred and thirty volts down to a trickle, too small for you to feel.",
+  "dir": "reassuring, easing down on 'trickle'"
+ },
+ {
+  "text": "But that trickle is enough to make a tiny bulb of neon gas glow orange.",
+  "dir": "wonder, delighted"
+ },
+ {
+  "text": "Here's the twist. No glow does not mean safe.",
+  "dir": "hushed on 'here's the twist', then firm warning"
+ },
+ {
+  "text": "Bright sunlight, a dry wooden stool, or a broken tester can all hide a live wire.",
+  "dir": "serious, listing clearly"
+ },
+ {
+  "text": "So a glow means danger. No glow only means maybe. Switch off the mains, and call an electrician.",
+  "dir": "confident payoff, caring at the end"
+ }
+]
