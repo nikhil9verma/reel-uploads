@@ -54,3 +54,6 @@
 - 2026-12-21: UPI money cut but friend got nothing (NPCI switch, 15 s bank response, pending/status checks, RBI 2019 TAT: P2P reversal T+1, Rs100/day after, P2M T+5)
 - 2026-12-21: Does the room heater eat oxygen? (no combustion = no O2 used, resistive wire, dry air; twist: angithi/gas heater in closed room = CO, binds haemoglobin 200-250x)
 - 2026-12-21: Fill petrol in the morning for more? (underground tank, positive displacement meter, pulser, preset valve at Rs500; cold petrol denser but tank temp steady, 10 C = <1%; check zero)
+- 2026-12-22: What if every lift cable snaps? (Betty Lou Oliver, Empire State 1945, several ropes, overspeed governor, wedge safeties on rails; twist: safety rope cut too; don't climb out of a stuck lift)
+- 2026-12-22: The line tester runs current through YOU (loop to ground, ~1 megohm resistor, ~0.2 mA, neon glow; twist: no glow does not mean safe)
+- 2026-12-22: Vultures found gas leaks / LPG smell is added (Union Oil 1938, ethyl mercaptan, ~1 ppb nose; twist: LPG sinks to the floor; no switches, 1906)

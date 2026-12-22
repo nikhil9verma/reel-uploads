@@ -8,6 +8,8 @@ Work in a fresh dir per day: `days/YYYY-MM-DD/NN-slug/` (NN continues from the l
 
 Every reel uses the same voice style and character as the posted Starlink reel: Gemini 3.8 Flash TTS, prebuilt voice **Orus** (firm), one call per line with a short emotion/pace direction in "dir" (curious on questions, hushed on the twist, confident payoff). Do not change the voice, model or style until nikhi says so.
 
+**If the take reads the notes aloud** (happens almost every time): `python3 tools/cut_preamble.py lines.json ~/b/<reel>`, then `SIL=.06 python3 tools/resplit_lines.py lines.json ~/b/<reel>`, then gemini_tts.py with GEMINI_API_KEY unset (rewrites words.json), then asr_verify.py. Free, no TTS request.
+
 ## 0. Preconditions (stop and report if any fails; never fall back to another voice)
 - `GEMINI_API_KEY` is set. Never print it, write it to a file, or commit it.
   If it is NOT set in the cloud: record the voice on nikhi's laptop instead (it has a working key). From a project thread, call start_remote_control with folder `C:\Users\nikhi\OneDrive\Documents\reels-automation` and ask it to download tools/gemini_tts.py and each reel's lines.json from this branch, run `python gemini_tts.py lines.json out/<reel> Orus` per reel, and push `out/<reel>/lines/*.wav` to `pipeline/days/<date>/<reel>/lines/` on this branch. Then copy those WAVs into `~/b/<reel>/lines/` and run build_reel.sh as usual (cached lines need no key).
@@ -53,6 +55,8 @@ Render takes ~4 min per reel; build reels in parallel in the background if time 
 - Buffer: `list_posts` for the channel first; scheduled posts must stay at most 10 (free plan). Then `create_post` per reel: channelId above, schedulingType automatic, mode customScheduled, dueAt today in IST (+05:30) at about 18:13, 20:04 and 21:34 IST (if a time has passed, use the next free slot that day or next morning), assets video url, text = caption + hashtags, metadata.instagram: type reel, shouldShareToFeed true, isAiGenerated true.
 
 - YouTube Shorts (same time as Instagram), via the Metricool connector: createScheduledPost with blogId 8642870 (timezone Asia/Calcutta), providers [{"network":"youtube"}], media = the same commit-SHA raw URL, text = the Instagram caption with "Follow @tech_with_pratyush for" changed to "Subscribe for" and #shorts added, youtubeData {"title": "<under 100 chars> #shorts", "type": "short", "privacy": "public", "tags": [5-8 topic tags], "category": "SCIENCE_TECHNOLOGY", "madeForKids": false, "isAiGeneratedContent": true}. Check Metricool's scheduled posts first so nothing is doubled. If Metricool is unavailable, post Instagram anyway and note it in report.md.
+
+- YouTube limit (found 22 Dec): Metricool's free plan PUBLISHES only 20 posts per calendar month (resets on the 1st). A scheduled post past that fails with "You have reached your Metricool account limit". Before scheduling, call getScheduledPosts for this month and count PUBLISHED; if 20 are used, skip YouTube and say so. Always check yesterday's posts for ERROR in Metricool and in Buffer (list_posts status error) and report them.
 
 ## 7. Record
 - Append the 3 topics to `used-topics.md`; write `days/<date>/report.md` (topics, Buffer post ids and times, sources, flags, any problem). Commit and push.
