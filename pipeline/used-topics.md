@@ -57,3 +57,6 @@
 - 2026-12-22: What if every lift cable snaps? (Betty Lou Oliver, Empire State 1945, several ropes, overspeed governor, wedge safeties on rails; twist: safety rope cut too; don't climb out of a stuck lift)
 - 2026-12-22: The line tester runs current through YOU (loop to ground, ~1 megohm resistor, ~0.2 mA, neon glow; twist: no glow does not mean safe)
 - 2026-12-22: Vultures found gas leaks / LPG smell is added (Union Oil 1938, ethyl mercaptan, ~1 ppb nose; twist: LPG sinks to the floor; no switches, 1906)
+- 2026-12-23: Train alarm chain (Godan Express, Kalu river bridge 2022, brake pipe air valve, hiss finds the coach; twist: letting go doesn't reset it; Section 141)
+- 2026-12-23: Petrol pump fire: static on you, not the phone (FCC/PEI, 150+ static reports, seat slide; twist: the vapour burns, not the liquid; touch metal first)
+- 2026-12-23: Slow fan = lower bill? (Kerala EMC 73.5/50/28.4 W, resistor vs electronic regulator; twist: old motor is the bigger waste, BLDC ~30 W)
