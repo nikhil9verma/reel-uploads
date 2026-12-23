@@ -1,0 +1,46 @@
+[
+ {
+  "text": "Papa says, slow the fan, save electricity. Your cousin says it makes no difference. One of them is wrong.",
+  "dir": "playful family drama, dramatic on the last sentence"
+ },
+ {
+  "text": "And the cousin has a point. Remember that big old regulator, the one that got warm?",
+  "dir": "nostalgic, curious"
+ },
+ {
+  "text": "Inside was a resistor. It slowed the fan by turning extra power into heat.",
+  "dir": "clear explainer, brisk"
+ },
+ {
+  "text": "So the story spread. Slow fan or fast fan, same bill.",
+  "dir": "gossipy, matter of fact"
+ },
+ {
+  "text": "Then Kerala's energy centre actually measured it. At full speed, about seventy-four watts.",
+  "dir": "detective tone, emphasise the number"
+ },
+ {
+  "text": "Old regulator, speed one? Fifty watts. So even the old box saved something.",
+  "dir": "surprised, pleased"
+ },
+ {
+  "text": "But the small modern regulator? Just twenty-eight watts. At the very same speed.",
+  "dir": "excited, emphasise 'twenty-eight'"
+ },
+ {
+  "text": "It doesn't burn the extra power. It simply lets less of it through.",
+  "dir": "calm, satisfying explanation"
+ },
+ {
+  "text": "Here's the twist. The bigger waste is the old motor itself.",
+  "dir": "hushed on 'here's the twist', reveal"
+ },
+ {
+  "text": "A new five star fan can run at full speed on around thirty watts.",
+  "dir": "amazed, brisk"
+ },
+ {
+  "text": "So Papa was right. Slow it down, switch it off when you leave, and send this to your cousin.",
+  "dir": "triumphant, warm, cheeky ending"
+ }
+]
