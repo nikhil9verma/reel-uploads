@@ -14,6 +14,16 @@ SR = 24000; GAP = 0.32
 os.makedirs(f'{OUT}/lines', exist_ok=True); os.makedirs(f'{OUT}/src', exist_ok=True)
 STYLE = ("You are the narrator of a fast, gripping Instagram tech reel for a young Indian audience. "
          "Speak clear English at a brisk storytelling pace with real emotion.")
+def pcm_bytes(d):
+    """Gemini may return a full WAV file with a provenance (C2PA) chunk after the audio; keep only the 'data' chunk,
+    otherwise that metadata plays as a loud 0.15 s crackle at the end of the reel."""
+    if d[:4] == b'RIFF':
+        i = 12
+        while i + 8 <= len(d):
+            n = int.from_bytes(d[i+4:i+8], 'little')
+            if d[i:i+4] == b'data': return d[i+8:min(i+8+n, len(d))][:n // 2 * 2]
+            i += 8 + n + (n & 1)
+    return d[:len(d) // 2 * 2]
 def synth(text, direction, raw=None):
     prompt = raw or f"{STYLE} Delivery: {direction}. Say exactly this, nothing else:\n{text}"
     body = {"contents": [{"parts": [{"text": prompt}]}],
@@ -32,7 +42,7 @@ def synth(text, direction, raw=None):
                 part = j['candidates'][0]['content']['parts'][0]['inlineData']
             except Exception:
                 raise SystemExit(f'{m}: no audio (maybe safety block): {json.dumps(j)[:400]}')
-            pcm = np.frombuffer(base64.b64decode(part['data']), dtype='<i2').astype(np.float32) / 32768
+            pcm = np.frombuffer(pcm_bytes(base64.b64decode(part['data'])), dtype='<i2').astype(np.float32) / 32768
             print(f'  {m} ok', file=sys.stderr); return pcm
     raise SystemExit(f'TTS failed: {err}')
 def trim(a, thr=0.012):

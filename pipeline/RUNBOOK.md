@@ -60,3 +60,6 @@ Render takes ~4 min per reel; build reels in parallel in the background if time 
 
 ## 7. Record
 - Append the 3 topics to `used-topics.md`; write `days/<date>/report.md` (topics, Buffer post ids and times, sources, flags, any problem). Commit and push.
+
+## Fixed 24 Dec: crackle at the end of the voice
+Gemini now returns a full WAV with a provenance (C2PA) chunk after the audio. The old gemini_tts.py played that metadata as a loud 0.2 s crackle on the last line. pcm_bytes() now keeps only the audio, so always use this branch's gemini_tts.py. Quick check: no samples above 32000 in voice_raw.wav.

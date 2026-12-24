@@ -60,3 +60,6 @@
 - 2026-12-23: Train alarm chain (Godan Express, Kalu river bridge 2022, brake pipe air valve, hiss finds the coach; twist: letting go doesn't reset it; Section 141)
 - 2026-12-23: Petrol pump fire: static on you, not the phone (FCC/PEI, 150+ static reports, seat slide; twist: the vapour burns, not the liquid; touch metal first)
 - 2026-12-23: Slow fan = lower bill? (Kerala EMC 73.5/50/28.4 W, resistor vs electronic regulator; twist: old motor is the bigger waste, BLDC ~30 W)
+- 2026-12-24: The world's first SMS said Merry Christmas (3 Dec 1992, typed on a PC, phone couldn't reply, 2.1 kg; SMS rides the signalling side channel; 160 characters; twist: one Hindi letter/emoji = 70; OTP works with data off)
+- 2026-12-24: The kitchen gas lighter has no battery (Curie brothers 1880, piezoelectric ceramic, spring + hammer, thousands of volts jump the gap; twist: works in reverse, quartz wall clock 32,768 Hz)
+- 2026-12-24: Why the neighbour screams SIX first (stream chopped into segments, CDN servers, buffer = roof tank; twist: nobody is live, Super Bowl 2026 antenna 19 s, cable 38 s, streams 48-62 s)
