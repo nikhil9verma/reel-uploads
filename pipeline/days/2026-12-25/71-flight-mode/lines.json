@@ -1,0 +1,57 @@
+[
+ {
+  "text": "In nineteen ninety-one, America banned flying with your phone on. And the reason was not the plane.",
+  "dir": "punchy, mysterious on the last sentence",
+  "gap": 0.14
+ },
+ {
+  "text": "On the road, your phone talks to a few towers nearby. Buildings block the rest.",
+  "dir": "clear explainer, brisk",
+  "gap": 0.14
+ },
+ {
+  "text": "Now take it up into the sky. Suddenly, one phone can reach many towers at once.",
+  "dir": "building wonder",
+  "gap": 0.14
+ },
+ {
+  "text": "And those towers reuse the same channels. So one flying phone could disturb calls in many places.",
+  "dir": "serious, stakes",
+  "gap": 0.14
+ },
+ {
+  "text": "So the ban was there to protect the network on the ground.",
+  "dir": "firm reveal",
+  "gap": 0.14
+ },
+ {
+  "text": "But can your phone crash the plane? Very unlikely. The pilot may hear it, though.",
+  "dir": "curious, calm, then teasing",
+  "gap": 0.14
+ },
+ {
+  "text": "When phones hunt for a signal, pilots can get a buzz in their headset. Right when they need to hear the landing instructions.",
+  "dir": "tense, urgent",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. The bigger scare came from the ground. In January twenty twenty-two, Air India cancelled flights to America, because of five G.",
+  "dir": "hushed on 'here's the twist', amazed at the end",
+  "gap": 0.14
+ },
+ {
+  "text": "The worry was a sensor that tells pilots their height while landing. The new five G signals sat close to its frequency.",
+  "dir": "serious explainer",
+  "gap": 0.14
+ },
+ {
+  "text": "Flight mode helps you too. Up there, your phone keeps searching for a tower, and drains your battery.",
+  "dir": "friendly, practical",
+  "gap": 0.14
+ },
+ {
+  "text": "So next time, just tap the little plane. The pilot gets a quieter headset, and you land with more battery.",
+  "dir": "warm, confident payoff",
+  "gap": 0.14
+ }
+]

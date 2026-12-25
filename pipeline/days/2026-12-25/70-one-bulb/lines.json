@@ -1,0 +1,52 @@
+[
+ {
+  "text": "One tiny bulb dies, and the whole string goes dark. Why does one bulb take down all its friends?",
+  "dir": "punchy, dramatic, curious on the question",
+  "gap": 0.14
+ },
+ {
+  "text": "The story starts on a Christmas tree in New York, in eighteen eighty-two.",
+  "dir": "warm storyteller",
+  "gap": 0.14
+ },
+ {
+  "text": "Edward Johnson, Edison's business partner, wired eighty red, white and blue bulbs around it by hand.",
+  "dir": "amused, impressed on the number",
+  "gap": 0.14
+ },
+ {
+  "text": "Today, your Diwali lights and Christmas lights share one simple secret. The bulbs stand in a line, holding hands.",
+  "dir": "friendly, intimate on 'secret'",
+  "gap": 0.14
+ },
+ {
+  "text": "The current must pass through every single one. If one lets go, everybody stops.",
+  "dir": "clear, sharp stop at the end",
+  "gap": 0.14
+ },
+ {
+  "text": "So why wire them like this? Because one tiny bulb can't survive your wall socket. That's two hundred and thirty volts.",
+  "dir": "curious, then serious",
+  "gap": 0.14
+ },
+ {
+  "text": "In a line, they share it. Each bulb takes just a small sip.",
+  "dir": "light, satisfied",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. Old filament bulbs carry a hidden backup. A tiny wire called a shunt.",
+  "dir": "hushed on 'here's the twist', reveal",
+  "gap": 0.14
+ },
+ {
+  "text": "When the filament burns out, the shunt wakes up, and lets the current pass. One dies, the rest keep glowing.",
+  "dir": "excited, relieved",
+  "gap": 0.14
+ },
+ {
+  "text": "So this Christmas, unplug it first. Then check every bulb. Somewhere, one of them has let go of a hand.",
+  "dir": "warm, confident payoff",
+  "gap": 0.14
+ }
+]

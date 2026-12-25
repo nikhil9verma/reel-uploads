@@ -63,3 +63,6 @@
 - 2026-12-24: The world's first SMS said Merry Christmas (3 Dec 1992, typed on a PC, phone couldn't reply, 2.1 kg; SMS rides the signalling side channel; 160 characters; twist: one Hindi letter/emoji = 70; OTP works with data off)
 - 2026-12-24: The kitchen gas lighter has no battery (Curie brothers 1880, piezoelectric ceramic, spring + hammer, thousands of volts jump the gap; twist: works in reverse, quartz wall clock 32,768 Hz)
 - 2026-12-24: Why the neighbour screams SIX first (stream chopped into segments, CDN servers, buffer = roof tank; twist: nobody is live, Super Bowl 2026 antenna 19 s, cable 38 s, streams 48-62 s)
+- 2026-12-25: One bulb dies, the whole string goes dark (series circuit, 230 V shared, Edward Johnson 1882 New York, 80 bulbs; twist: hidden shunt wire in filament bulbs; loose bulb, unplug first)
+- 2026-12-25: Why flight mode exists (FCC 1991 ban protected ground towers, many towers from the sky, channel reuse, pilot headset buzz; twist: Jan 2022 Air India cancelled US flights over 5G near the radio altimeter band; battery drain)
+- 2026-12-25: The T button on your switchboard (RCCB 30 mA vs MCB, NCRB 15,861 electrocution deaths in 2024, <0.3 s; twist: live + neutral together may not trip; test button makes a fake leak)

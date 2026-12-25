@@ -1,0 +1,57 @@
+[
+ {
+  "text": "There's a small button in your home marked T. Press it, and the power goes off. That's exactly what it should do.",
+  "dir": "mysterious, then firm",
+  "gap": 0.14
+ },
+ {
+  "text": "Most people never touch it. But it tests the one switch built to save you from a shock.",
+  "dir": "quiet, serious",
+  "gap": 0.14
+ },
+ {
+  "text": "In twenty twenty-four, electrocution killed more than fifteen thousand people in India. Over forty, every single day.",
+  "dir": "grave, slow on the numbers",
+  "gap": 0.14
+ },
+ {
+  "text": "You think the MCB will save you? It protects the wires, not you.",
+  "dir": "challenging, sharp",
+  "gap": 0.14
+ },
+ {
+  "text": "It waits for a big current. The current that can kill you is far smaller.",
+  "dir": "tense explainer",
+  "gap": 0.14
+ },
+ {
+  "text": "So there's another switch, called the RCCB. It compares the current going out with the current coming back.",
+  "dir": "clear, brisk",
+  "gap": 0.14
+ },
+ {
+  "text": "If just thirty milliamps go missing, it knows there's a leak. Maybe, through a person.",
+  "dir": "suspense, hushed at the end",
+  "gap": 0.14
+ },
+ {
+  "text": "And it cuts the power in under a third of a second.",
+  "dir": "fast, impressed",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. Touch live and neutral together, and it may not trip. To the switch, you look like a normal appliance.",
+  "dir": "hushed on 'here's the twist', warning",
+  "gap": 0.14
+ },
+ {
+  "text": "So will yours work on the day you need it? That's what the T button checks. It makes a small fake leak.",
+  "dir": "curious, then reassuring",
+  "gap": 0.14
+ },
+ {
+  "text": "So press T tonight. Power gone? Good, switch it back on. Nothing happened? Call an electrician.",
+  "dir": "direct, confident, urgent on the last sentence",
+  "gap": 0.14
+ }
+]
