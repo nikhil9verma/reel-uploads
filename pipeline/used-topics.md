@@ -66,3 +66,6 @@
 - 2026-12-25: One bulb dies, the whole string goes dark (series circuit, 230 V shared, Edward Johnson 1882 New York, 80 bulbs; twist: hidden shunt wire in filament bulbs; loose bulb, unplug first)
 - 2026-12-25: Why flight mode exists (FCC 1991 ban protected ground towers, many towers from the sky, channel reuse, pilot headset buzz; twist: Jan 2022 Air India cancelled US flights over 5G near the radio altimeter band; battery drain)
 - 2026-12-25: The T button on your switchboard (RCCB 30 mA vs MCB, NCRB 15,861 electrocution deaths in 2024, <0.3 s; twist: live + neutral together may not trip; test button makes a fake leak)
+- 2026-12-26: The D-26 code on your gas cylinder (letter = quarter, number = year, test-due date; twist: not an expiry date but an exam date; water test 25 kg/cm2 for 30 s, ~10x car tyre, retest every 5 years)
+- 2026-12-26: Why railways put crackers on the track in fog (detonators, fogman, 10 m apart, 270 m before the signal, Edward Cowper 1841; twist: GPS Fog PASS box, 75 vs 60 km/h)
+- 2026-12-26: How your phone finds you with no internet (GPS ~20,200 km, time signal delay, 4 satellites; twist: satellite doesn't know you exist, phone only listens; map/roads need internet, first fix slower)
