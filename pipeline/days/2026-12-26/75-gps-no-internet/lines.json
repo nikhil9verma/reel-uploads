@@ -1,0 +1,57 @@
+[
+ {
+  "text": "Turn off your internet. Take out your SIM. Now open your map. The blue dot still finds you.",
+  "dir": "mysterious, gripping",
+  "gap": 0.14
+ },
+ {
+  "text": "No network at all. So who is telling your phone where you are?",
+  "dir": "curious, suspicious",
+  "gap": 0.14
+ },
+ {
+  "text": "Look up. Twenty thousand kilometres above you, around thirty satellites are shouting, all day long.",
+  "dir": "awe",
+  "gap": 0.14
+ },
+ {
+  "text": "And they shout just two things. Where I am. And what time it is.",
+  "dir": "playful, clear",
+  "gap": 0.14
+ },
+ {
+  "text": "Your phone hears the shout, and checks how late it came. That tiny delay tells it how far the satellite is.",
+  "dir": "clear explainer, fascinated",
+  "gap": 0.14
+ },
+ {
+  "text": "One satellite, and you could be anywhere on a huge circle. Add two more, and the circles cross. A fourth one fixes the clock.",
+  "dir": "building up, brisk",
+  "gap": 0.14
+ },
+ {
+  "text": "And the dot lands on your street.",
+  "dir": "satisfied, short",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. The satellite has no idea that you exist. Your phone never replies. It only listens.",
+  "dir": "hushed on 'here's the twist', slow and eerie",
+  "gap": 0.14
+ },
+ {
+  "text": "Then why does the map go blank? Because the dot is free. The roads and the traffic come from the internet.",
+  "dir": "questioning, then clear",
+  "gap": 0.14
+ },
+ {
+  "text": "The internet also gives your phone a head start. Without it, the first fix can take a minute or more.",
+  "dir": "matter of fact, helpful",
+  "gap": 0.14
+ },
+ {
+  "text": "So before your next trip, download the map. No network on the mountain? The blue dot will still find you.",
+  "dir": "warm, confident payoff",
+  "gap": 0.14
+ }
+]

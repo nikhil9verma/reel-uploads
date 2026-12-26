@@ -1,0 +1,57 @@
+[
+ {
+  "text": "Check your gas cylinder right now. If it says D twenty-six, its date runs out on thirty-first December.",
+  "dir": "urgent, gripping",
+  "gap": 0.14
+ },
+ {
+  "text": "No, it won't blow up on New Year's Eve. But most people read this code wrong.",
+  "dir": "amused, then serious",
+  "gap": 0.14
+ },
+ {
+  "text": "Look at the metal strips near the handle. You'll see one letter, and a number.",
+  "dir": "curious, pointing",
+  "gap": 0.14
+ },
+ {
+  "text": "The number is the year. The letter is the quarter. A means January to March. B, April to June.",
+  "dir": "clear, brisk",
+  "gap": 0.14
+ },
+ {
+  "text": "C, July to September. And D, October to December. So D twenty-six ends with this year.",
+  "dir": "brisk, landing on the last sentence",
+  "gap": 0.14
+ },
+ {
+  "text": "But what exactly ends? Not the gas. Not the cylinder.",
+  "dir": "suspense, slow",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. It's not an expiry date at all. It's an exam date.",
+  "dir": "hushed on 'here's the twist', then confident",
+  "gap": 0.14
+ },
+ {
+  "text": "When it's due, the cylinder is filled with water, and squeezed from inside. Twenty-five kilos, on every square centimetre.",
+  "dir": "tense explainer, heavy on the number",
+  "gap": 0.14
+ },
+ {
+  "text": "That's about ten times the pressure in a car tyre. For thirty seconds. No leak allowed.",
+  "dir": "impressed, tight",
+  "gap": 0.14
+ },
+ {
+  "text": "Pass, and it gets fresh paint and a new date. Fail, and it should never reach a kitchen.",
+  "dir": "firm, contrast",
+  "gap": 0.14
+ },
+ {
+  "text": "So read the code before you take the next one. Date already gone? Ask them to change it.",
+  "dir": "direct, confident",
+  "gap": 0.14
+ }
+]
