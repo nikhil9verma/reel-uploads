@@ -69,3 +69,6 @@
 - 2026-12-26: The D-26 code on your gas cylinder (letter = quarter, number = year, test-due date; twist: not an expiry date but an exam date; water test 25 kg/cm2 for 30 s, ~10x car tyre, retest every 5 years)
 - 2026-12-26: Why railways put crackers on the track in fog (detonators, fogman, 10 m apart, 270 m before the signal, Edward Cowper 1841; twist: GPS Fog PASS box, 75 vs 60 km/h)
 - 2026-12-26: How your phone finds you with no internet (GPS ~20,200 km, time signal delay, 4 satellites; twist: satellite doesn't know you exist, phone only listens; map/roads need internet, first fix slower)
+- 2026-12-27: Who decides midnight in India (CSIR-NPL Delhi, 8 atomic clocks, weighted average = IST, 9,192,631,770, 3 lakh years; twist: networks take time from GPS; IST rules in force Feb 2027)
+- 2026-12-27: Sausage on a touchscreen (South Korea winter 2010, ~+40% sales, wire grid + electric field, salty body, wool gap; twist: phone doesn't know what a finger is, banana works; glove mode)
+- 2026-12-27: How an electric kettle knows water is boiling (steam passage in handle, two-metal snap disc, click, Leh 88 C; twist: lid open = may never switch off; boil-dry backup, MAX line)

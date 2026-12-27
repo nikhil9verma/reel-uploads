@@ -1,0 +1,57 @@
+[
+ {
+  "text": "Your electric kettle has no idea how hot the water is. Then how does it switch off right when it boils?",
+  "dir": "curious, gripping",
+  "gap": 0.14
+ },
+ {
+  "text": "In a basic kettle, there's no chip. And no thermometer in the water.",
+  "dir": "mysterious, short",
+  "gap": 0.14
+ },
+ {
+  "text": "And boiling isn't always a hundred degrees. In Mumbai, yes. But high up in Leh, water boils at around eighty-eight.",
+  "dir": "surprised, clear",
+  "gap": 0.14
+ },
+ {
+  "text": "So the kettle ignores the water. It waits for the steam.",
+  "dir": "hushed reveal",
+  "gap": 0.14
+ },
+ {
+  "text": "The moment water boils, steam rushes down a hidden passage. Often, it's inside the handle.",
+  "dir": "excited, fast",
+  "gap": 0.14
+ },
+ {
+  "text": "At the end sits a tiny disc, made of two metals stuck together. One grows more than the other when it's hot.",
+  "dir": "clear explainer",
+  "gap": 0.14
+ },
+ {
+  "text": "So the disc bends, and bends, and snaps. That's the click you hear. Power off.",
+  "dir": "building up, sharp on 'snaps'",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. Leave the lid open, and it may never click. The steam escapes, and the disc stays cool.",
+  "dir": "hushed on 'here's the twist', then warning",
+  "gap": 0.14
+ },
+ {
+  "text": "The water keeps boiling away, until a second safety switch near the base has to save the kettle.",
+  "dir": "tense",
+  "gap": 0.14
+ },
+ {
+  "text": "And don't fill it above the max line. Water can get into that passage, and the kettle may stay on.",
+  "dir": "firm warning",
+  "gap": 0.14
+ },
+ {
+  "text": "So close the lid, and wait for the click. That's just steam, telling you it's chai time.",
+  "dir": "warm, smiling payoff",
+  "gap": 0.14
+ }
+]

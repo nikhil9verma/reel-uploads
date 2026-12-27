@@ -1,0 +1,52 @@
+[
+ {
+  "text": "This New Year's Eve, one small room in Delhi decides when it's midnight for all of India.",
+  "dir": "mysterious, gripping",
+  "gap": 0.14
+ },
+ {
+  "text": "There's no giant clock inside. Not even hands. Just eight machines, sitting in metal racks.",
+  "dir": "curious, hushed",
+  "gap": 0.14
+ },
+ {
+  "text": "Some of them follow atoms that beat more than nine billion times. Every single second.",
+  "dir": "awe, heavy on the number",
+  "gap": 0.14
+ },
+ {
+  "text": "A cheap watch can slip ten seconds in a month. These would need about three lakh years to slip by one.",
+  "dir": "impressed, contrast",
+  "gap": 0.14
+ },
+ {
+  "text": "And they vote. The eight clocks are compared, and their average becomes Indian Standard Time.",
+  "dir": "playful, clear",
+  "gap": 0.14
+ },
+ {
+  "text": "So your phone gets its time from that room. Right?",
+  "dir": "teasing question",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. Mostly, it doesn't. Our mobile networks take their time from GPS. American satellites.",
+  "dir": "hushed on 'here's the twist', then serious",
+  "gap": 0.14
+ },
+ {
+  "text": "And that signal can be jammed, or even faked. But payments, trains and power lines all need the exact time.",
+  "dir": "tense, stakes",
+  "gap": 0.14
+ },
+ {
+  "text": "So India made a new rule. From February twenty twenty-seven, networks and banks must take their time from Indian sources.",
+  "dir": "firm, proud",
+  "gap": 0.14
+ },
+ {
+  "text": "So when you shout Happy New Year, think of that room. Eight clocks have already agreed.",
+  "dir": "warm, confident payoff",
+  "gap": 0.14
+ }
+]
