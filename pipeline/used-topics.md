@@ -72,3 +72,6 @@
 - 2026-12-27: Who decides midnight in India (CSIR-NPL Delhi, 8 atomic clocks, weighted average = IST, 9,192,631,770, 3 lakh years; twist: networks take time from GPS; IST rules in force Feb 2027)
 - 2026-12-27: Sausage on a touchscreen (South Korea winter 2010, ~+40% sales, wire grid + electric field, salty body, wool gap; twist: phone doesn't know what a finger is, banana works; glove mode)
 - 2026-12-27: How an electric kettle knows water is boiling (steam passage in handle, two-metal snap disc, click, Leh 88 C; twist: lid open = may never switch off; boil-dry backup, MAX line)
+- 2026-12-28: The red light on the electricity meter counts your money (Edison's weighed zinc plates 1882, 3200 imp/kWh, bulb 1 blink/2 min vs geyser ~2/s; twist: still blinks with everything off = standby, set-top box Prayas study)
+- 2026-12-28: Why the fridge won't reopen right away (1950s latch, 1956 US Refrigerator Safety Act, magnet seal; warm air cools, pressure drops; twist: kitchen air pushes the door shut; Rs10 note seal test)
+- 2026-12-28: Why blue is the hardest firework (orange only before 1830s, Italy, potassium chlorate, strontium/barium/sodium, salty water on gas flame; twist: more heat kills blue, copper compound breaks)
