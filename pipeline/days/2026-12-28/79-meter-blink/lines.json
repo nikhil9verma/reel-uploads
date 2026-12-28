@@ -1,0 +1,57 @@
+[
+ {
+  "text": "In the eighteen eighties, your electricity bill was made by weighing metal.",
+  "dir": "intriguing, disbelief on 'weighing metal'",
+  "gap": 0.14
+ },
+ {
+  "text": "Every month, a man from Thomas Edison's company came and took away your zinc plates.",
+  "dir": "storytelling, slightly suspicious",
+  "gap": 0.14
+ },
+ {
+  "text": "More electricity, more zinc moved from one plate to the other. That weight was your bill. Many customers didn't trust it.",
+  "dir": "clear, then amused",
+  "gap": 0.14
+ },
+ {
+  "text": "Today, your meter has a tiny red light that blinks. No, it doesn't just mean, power is on.",
+  "dir": "relatable, casual",
+  "gap": 0.14
+ },
+ {
+  "text": "It's counting. See the number printed near it? On many Indian meters, it's thirty two hundred per unit.",
+  "dir": "revealing, confident",
+  "gap": 0.14
+ },
+ {
+  "text": "So every thirty two hundred blinks, you pay for one unit.",
+  "dir": "firm, brisk",
+  "gap": 0.14
+ },
+ {
+  "text": "One LED bulb? About one blink every two minutes. A geyser? Almost two blinks every second.",
+  "dir": "playful contrast, slow then fast",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. Switch off the lights, the fans, even the fridge. Now watch the light for five minutes. It may still blink.",
+  "dir": "hushed on 'here's the twist', building suspense",
+  "gap": 0.14
+ },
+ {
+  "text": "That's standby. One Indian study found, set top boxes used almost full power, even on standby.",
+  "dir": "surprised, explaining",
+  "gap": 0.14
+ },
+ {
+  "text": "So before you sleep, switch it off at the wall. Not just with the remote.",
+  "dir": "helpful, direct",
+  "gap": 0.14
+ },
+ {
+  "text": "Edison's customers had to trust a man with a weighing scale. You just have to count the blinks.",
+  "dir": "satisfied, confident payoff",
+  "gap": 0.14
+ }
+]
