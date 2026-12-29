@@ -75,3 +75,6 @@
 - 2026-12-28: The red light on the electricity meter counts your money (Edison's weighed zinc plates 1882, 3200 imp/kWh, bulb 1 blink/2 min vs geyser ~2/s; twist: still blinks with everything off = standby, set-top box Prayas study)
 - 2026-12-28: Why the fridge won't reopen right away (1950s latch, 1956 US Refrigerator Safety Act, magnet seal; warm air cools, pressure drops; twist: kitchen air pushes the door shut; Rs10 note seal test)
 - 2026-12-28: Why blue is the hardest firework (orange only before 1830s, Italy, potassium chlorate, strontium/barium/sodium, salty water on gas flame; twist: more heat kills blue, copper compound breaks)
+- 2026-12-29: One monkey blacked out Sri Lanka / why crows sit on live wires (Panadura 9 Feb 2025, two phases + earth, same voltage on both feet; twist: over 50% solar, low inertia, dominoes; kite on a wire, you are the bridge)
+- 2026-12-29: Super glue was rejected for being too sticky (Coover 1942 gun sights, 1951 prisms glued, sets with water not drying, chains; twist: cotton makes it heat to 91 C; warm soapy water)
+- 2026-12-29: Escalator brushes are not for shoes (Japan 2007 soft clogs, NITE tests, step-wall gap of a few mm, RDSO dress guard for sarees; twist: brush can't stop anything, hidden skirt switch cuts power; stop button)

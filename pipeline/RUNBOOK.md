@@ -63,3 +63,9 @@ Render takes ~4 min per reel; build reels in parallel in the background if time 
 
 ## Fixed 24 Dec: crackle at the end of the voice
 Gemini now returns a full WAV with a provenance (C2PA) chunk after the audio. The old gemini_tts.py played that metadata as a loud 0.2 s crackle on the last line. pcm_bytes() now keeps only the audio, so always use this branch's gemini_tts.py. Quick check: no samples above 32000 in voice_raw.wav.
+
+## Helpers added 29 Dec
+- `tools/preview3.sh DAY/REEL`: every scene at 25%, 55% and 90% in one sheet (needs real words.json in the reel folder). Catches off-screen labels and empty openings.
+- `MAXP=.28 python3 tools/squeeze_pauses.py ~/b/<reel>`: shortens long pauses inside lines (saves 2-5 s); rerun gemini_tts.py with the key unset afterwards.
+- `tools/verify_mp4.sh FILE.mp4`: size, length, loudness, speech text and 10 frames of the finished video.
+- If resplit_lines.py ends in a segmentation fault, it repeats on every run: cut the merged lines by hand at the pauses in `lines/`.
