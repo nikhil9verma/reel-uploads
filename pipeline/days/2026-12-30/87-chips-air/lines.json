@@ -1,0 +1,62 @@
+[
+ {
+  "text": "The air in your chips packet is not air.",
+  "dir": "hushed, intriguing, punch on 'not air'",
+  "gap": 0.14
+ },
+ {
+  "text": "Go back a hundred years. Chips were sold loose, from big barrels. The ones at the bottom were stale.",
+  "dir": "storytelling, slightly disgusted",
+  "gap": 0.14
+ },
+ {
+  "text": "Then in California, Laura Scudder had an idea. Her workers ironed wax paper into bags, and sealed the chips inside.",
+  "dir": "warm, inventive",
+  "gap": 0.14
+ },
+ {
+  "text": "Now they stayed crisp for longer. But one enemy was still inside. Oxygen.",
+  "dir": "tense, ominous on 'oxygen'",
+  "gap": 0.14
+ },
+ {
+  "text": "Chips are full of oil. Oxygen slowly attacks that oil, and the taste goes bad.",
+  "dir": "explaining, slight disgust",
+  "gap": 0.14
+ },
+ {
+  "text": "So today, companies fill in nitrogen. You're breathing it right now. It just doesn't attack the oil.",
+  "dir": "confident reveal",
+  "gap": 0.14
+ },
+ {
+  "text": "They say it's a cushion too. Otherwise, you'd be buying chips powder.",
+  "dir": "joking, smiling",
+  "gap": 0.14
+ },
+ {
+  "text": "Take that packet to Leh, and it swells like a balloon. The air outside is thinner, so the gas inside pushes out.",
+  "dir": "excited, visual",
+  "gap": 0.14
+ },
+ {
+  "text": "Here's the twist. That silver layer isn't a sheet of foil. It's plastic, with aluminium over a thousand times thinner than your hair.",
+  "dir": "hushed on 'here's the twist', then amazed",
+  "gap": 0.14
+ },
+ {
+  "text": "It blocks light, moisture and oxygen. It's also why the packet is so hard to recycle.",
+  "dir": "clear, then regretful",
+  "gap": 0.14
+ },
+ {
+  "text": "So are you being cheated? Don't judge the size. Check the net weight, in grams.",
+  "dir": "direct, helpful",
+  "gap": 0.14
+ },
+ {
+  "text": "You didn't buy a bag of air. You bought a few chips, with a bodyguard.",
+  "dir": "satisfied, playful payoff",
+  "gap": 0.14
+ }
+]

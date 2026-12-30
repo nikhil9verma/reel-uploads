@@ -78,3 +78,6 @@
 - 2026-12-29: One monkey blacked out Sri Lanka / why crows sit on live wires (Panadura 9 Feb 2025, two phases + earth, same voltage on both feet; twist: over 50% solar, low inertia, dominoes; kite on a wire, you are the bridge)
 - 2026-12-29: Super glue was rejected for being too sticky (Coover 1942 gun sights, 1951 prisms glued, sets with water not drying, chains; twist: cotton makes it heat to 91 C; warm soapy water)
 - 2026-12-29: Escalator brushes are not for shoes (Japan 2007 soft clogs, NITE tests, step-wall gap of a few mm, RDSO dress guard for sarees; twist: brush can't stop anything, hidden skirt switch cuts power; stop button)
+- 2026-12-30: The New Year's Eve breath test was once a balloon (Drunkometer, Indianapolis 31 Dec 1938, purple liquid; fuel cell platinum sensor makes current, 30 mg/100 ml, Rs 10,000/6 months; twist: mouthwash can fail you for ~15 min; gum doesn't help)
+- 2026-12-30: Bluetooth is named after a king with a dead tooth (Harald, Jim Kardach 1996, 79 channels, 1600 hops/s, skips WiFi; twist: temporary name, companies voted for PAN; logo = H + B runes)
+- 2026-12-30: The air in a chips packet is not air (barrels, Laura Scudder 1926 wax paper bag, nitrogen vs oxygen on oil, swells in Leh; twist: silver layer is plastic with 30-50 nm aluminium; check net weight)
