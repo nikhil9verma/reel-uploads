@@ -81,3 +81,6 @@
 - 2026-12-30: The New Year's Eve breath test was once a balloon (Drunkometer, Indianapolis 31 Dec 1938, purple liquid; fuel cell platinum sensor makes current, 30 mg/100 ml, Rs 10,000/6 months; twist: mouthwash can fail you for ~15 min; gum doesn't help)
 - 2026-12-30: Bluetooth is named after a king with a dead tooth (Harald, Jim Kardach 1996, 79 channels, 1600 hops/s, skips WiFi; twist: temporary name, companies voted for PAN; logo = H + B runes)
 - 2026-12-30: The air in a chips packet is not air (barrels, Laura Scudder 1926 wax paper bag, nitrogen vs oxygen on oil, swells in Leh; twist: silver layer is plastic with 30-50 nm aluminium; check net weight)
+- 2026-12-31: The hole in a pen cap is not for the ink (Indian Pediatrics 2016, 7 boys, ISO 11540, 16 mm / 8 litres a minute; twist: only buys time, 3 needed lung surgery; ink hole is on the side; back blows, 112)
+- 2026-12-31: Your matchstick is only half a match (John Walker 1826 hearth, white phosphorus jaw disease, red phosphorus + glass on the strip; twist: a speck turns white for a moment; Sivakasi/Kovilpatti)
+- 2026-12-31: Why old phones wake up in 1970 (Facebook 46 years of friendship 31 Dec 2015, Unix seconds, iPhone 1970 freeze 2016; twist: 32-bit counter ends 19 Jan 2038, back to 1901)
