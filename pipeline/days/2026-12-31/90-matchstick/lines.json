@@ -1,0 +1,67 @@
+[
+ {
+  "text": "A chemist scraped a stick on his fireplace. It burst into flames.",
+  "dir": "gripping, sudden excitement",
+  "gap": 0.05
+ },
+ {
+  "text": "That was John Walker, in England, eighteen twenty six. He was only mixing chemicals. By accident, he found the friction match.",
+  "dir": "storytelling, brisk",
+  "gap": 0.05
+ },
+ {
+  "text": "He never patented it. So others copied it.",
+  "dir": "wry, short",
+  "gap": 0.05
+ },
+ {
+  "text": "Then came a new match, made with white phosphorus. It could light almost anywhere. A wall. Even a shoe.",
+  "dir": "excited, building",
+  "gap": 0.05
+ },
+ {
+  "text": "But it was poison. In the factories, it slowly destroyed workers' jaw bones.",
+  "dir": "dark, hushed",
+  "gap": 0.05
+ },
+ {
+  "text": "So how do you make a match safe? You split the recipe in two.",
+  "dir": "curious, then clever",
+  "gap": 0.05
+ },
+ {
+  "text": "Half goes on the stick. It carries the fuel, and a chemical full of oxygen.",
+  "dir": "explaining, clear",
+  "gap": 0.05
+ },
+ {
+  "text": "The other half goes on the box. That brown strip has red phosphorus, and powdered glass.",
+  "dir": "revealing",
+  "gap": 0.05
+ },
+ {
+  "text": "Here's the twist. When you strike it, the heat turns a tiny speck of red phosphorus into the dangerous white one.",
+  "dir": "hushed on 'here's the twist', then amazed",
+  "gap": 0.05
+ },
+ {
+  "text": "That speck catches fire in air, by itself. And it lights the stick.",
+  "dir": "fast, thrilling",
+  "gap": 0.05
+ },
+ {
+  "text": "That's why a worn out strip gives you no fire. The stick is fine. The box is finished.",
+  "dir": "aha, amused",
+  "gap": 0.05
+ },
+ {
+  "text": "And most of India's matches come from one corner of Tamil Nadu, around Sivakasi and Kovilpatti.",
+  "dir": "proud, warm",
+  "gap": 0.05
+ },
+ {
+  "text": "So your matchstick is only half a match. The other half is the box.",
+  "dir": "satisfied, confident payoff",
+  "gap": 0.05
+ }
+]

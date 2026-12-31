@@ -1,0 +1,62 @@
+[
+ {
+  "text": "Seven Indian boys breathed in a piece of their pen. A tiny hole kept them breathing.",
+  "dir": "gripping, serious, relief on the second sentence",
+  "gap": 0.05
+ },
+ {
+  "text": "Look at your pen cap. See the hole at the top? Most people think it's for the ink.",
+  "dir": "friendly, curious",
+  "gap": 0.05
+ },
+ {
+  "text": "Now remember your exam hall. What do we all do with the cap? We chew it.",
+  "dir": "nostalgic, teasing",
+  "gap": 0.05
+ },
+ {
+  "text": "One sudden laugh, one deep breath, and it can go down the wrong pipe.",
+  "dir": "quick, then serious",
+  "gap": 0.05
+ },
+ {
+  "text": "A solid cap can sit there like a cork. No air gets past.",
+  "dir": "tense, short",
+  "gap": 0.05
+ },
+ {
+  "text": "So there's a world safety standard, just for pen caps. Make it too big to go in. Or let air pass through.",
+  "dir": "surprised, then clear",
+  "gap": 0.05
+ },
+ {
+  "text": "At least eight litres of air, every minute. An adult at rest needs about six.",
+  "dir": "impressed, explaining",
+  "gap": 0.05
+ },
+ {
+  "text": "Now, back to those seven boys. Most came in with a cough. Some, weeks later. Every piece the doctors took out had a hole.",
+  "dir": "storytelling, hushed on the last sentence",
+  "gap": 0.05
+ },
+ {
+  "text": "Here's the twist. The hole only buys time. Three of them still needed lung surgery. All seven recovered.",
+  "dir": "hushed on 'here's the twist', serious, then relieved",
+  "gap": 0.05
+ },
+ {
+  "text": "And the ink? That's a different hole. On many pens, it's on the side. Air goes in, so ink can flow down.",
+  "dir": "light, explaining",
+  "gap": 0.05
+ },
+ {
+  "text": "So don't chew the cap. If someone is choking and can't breathe, hit hard between the shoulder blades, and call one one two.",
+  "dir": "firm, caring",
+  "gap": 0.05
+ },
+ {
+  "text": "That little hole was never for the ink. It was for you.",
+  "dir": "warm, confident payoff",
+  "gap": 0.05
+ }
+]
