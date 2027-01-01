@@ -69,3 +69,7 @@ Gemini now returns a full WAV with a provenance (C2PA) chunk after the audio. Th
 - `MAXP=.28 python3 tools/squeeze_pauses.py ~/b/<reel>`: shortens long pauses inside lines (saves 2-5 s); rerun gemini_tts.py with the key unset afterwards.
 - `tools/verify_mp4.sh FILE.mp4`: size, length, loudness, speech text and 10 frames of the finished video.
 - If resplit_lines.py ends in a segmentation fault, it repeats on every run: cut the merged lines by hand at the pauses in `lines/`.
+
+## Helper added 1 Jan 2027
+- `python3 tools/seg_asr.py ~/b/<reel>/lines/NN.wav`: prints what is said between each pause with times, so a mis-split or segfaulted take can be recut by hand in one go. Check both sides of a cut: text can hide after a short pause at the end of a line.
+- Too long (over 62 s)? Run `ffmpeg -af atempo=1.03` to `1.055` on the lines/*.wav files, rerun gemini_tts.py with the key unset, then build.

@@ -84,3 +84,6 @@
 - 2026-12-31: The hole in a pen cap is not for the ink (Indian Pediatrics 2016, 7 boys, ISO 11540, 16 mm / 8 litres a minute; twist: only buys time, 3 needed lung surgery; ink hole is on the side; back blows, 112)
 - 2026-12-31: Your matchstick is only half a match (John Walker 1826 hearth, white phosphorus jaw disease, red phosphorus + glass on the strip; twist: a speck turns white for a moment; Sivakasi/Kovilpatti)
 - 2026-12-31: Why old phones wake up in 1970 (Facebook 46 years of friendship 31 Dec 2015, Unix seconds, iPhone 1970 freeze 2016; twist: 32-bit counter ends 19 Jan 2038, back to 1901)
+- 2027-01-01: Car tyres used to be white (rubber milk, Kerala ~70%, zinc oxide, Goodrich + Binney & Smith/Crayola, carbon black soot grips rubber chains, 10x wear; twist: silica blocks static, hidden black strip; wear bars)
+- 2027-01-01: You don't need 10,000 steps (1965 Manpo meter, accelerometer weight on springs, 1 bump = 1 step, auto ride fools it; twist: Lancet 2025, 57 studies, ~7,000 steps, 47% lower risk vs 2,000)
+- 2027-01-01: Bubble wrap was wallpaper (1957 shower curtains, greenhouse flop, IBM 1401, cricket-catch cushioning, hidden air barrier; twist: 2015 version that hardly pops, 1 truck = 47)
