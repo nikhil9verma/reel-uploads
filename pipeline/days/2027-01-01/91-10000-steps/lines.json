@@ -1,0 +1,62 @@
+[
+ {
+  "text": "In nineteen sixty five, a Japanese company sold a small meter, with one magic number. You are still chasing it.",
+  "dir": "gripping, mysterious, punch on 'still chasing it'",
+  "gap": 0.05
+ },
+ {
+  "text": "Ten thousand steps. It's on your phone, your watch, and maybe your New Year's resolution.",
+  "dir": "playful, teasing",
+  "gap": 0.05
+ },
+ {
+  "text": "They called it the Manpo meter. In Japanese, manpo means ten thousand steps. One full round of the dial, and you were done.",
+  "dir": "storytelling, brisk",
+  "gap": 0.05
+ },
+ {
+  "text": "A walking campaign was already using that number. It was easy to remember. But no study had tested it.",
+  "dir": "dry, hushed on the last sentence",
+  "gap": 0.05
+ },
+ {
+  "text": "And how does your phone even count? It can't see your feet.",
+  "dir": "curious, quick",
+  "gap": 0.05
+ },
+ {
+  "text": "Inside, there's a tiny weight, on tiny springs. Every step shakes your body, and that weight moves.",
+  "dir": "explaining, amazed",
+  "gap": 0.05
+ },
+ {
+  "text": "The phone sees a wave. One bump, one step.",
+  "dir": "short, clear",
+  "gap": 0.05
+ },
+ {
+  "text": "But a bumpy auto ride has bumps too. So the phone looks for a steady walking rhythm. Sometimes, it still gets fooled.",
+  "dir": "amused",
+  "gap": 0.05
+ },
+ {
+  "text": "Here's the twist. In twenty twenty five, scientists put fifty seven studies together. The big gains came by about seven thousand steps.",
+  "dir": "hushed on 'here's the twist', then revealing",
+  "gap": 0.05
+ },
+ {
+  "text": "People who walked seven thousand had a forty seven percent lower risk of early death than people who walked two thousand.",
+  "dir": "serious, impressed",
+  "gap": 0.05
+ },
+ {
+  "text": "After that, the extra benefit gets small. And even four thousand is much better than two.",
+  "dir": "reassuring",
+  "gap": 0.05
+ },
+ {
+  "text": "So this new year, don't chase a number from an old meter. Just walk a little more than yesterday.",
+  "dir": "warm, confident payoff",
+  "gap": 0.05
+ }
+]

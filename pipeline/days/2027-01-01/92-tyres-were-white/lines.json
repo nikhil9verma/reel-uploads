@@ -1,0 +1,62 @@
+[
+ {
+  "text": "Car tyres used to be white. Then a crayon company helped turn them black.",
+  "dir": "gripping, surprised on 'crayon company'",
+  "gap": 0.05
+ },
+ {
+  "text": "It sounds fake. But look at the rubber tree. Its milk is white. And about seventy percent of India's rubber comes from Kerala.",
+  "dir": "playful, then informative",
+  "gap": 0.05
+ },
+ {
+  "text": "Early makers even mixed in a white powder, zinc oxide. So the tyres stayed pale.",
+  "dir": "storytelling",
+  "gap": 0.05
+ },
+ {
+  "text": "They looked beautiful. But they wore out fast.",
+  "dir": "short, dry",
+  "gap": 0.05
+ },
+ {
+  "text": "Then one company added a little black powder, just to change the colour. And something strange happened. The black part lasted longer.",
+  "dir": "curious, building, hushed on the last sentence",
+  "gap": 0.05
+ },
+ {
+  "text": "That powder is carbon black. Basically, very fine soot.",
+  "dir": "revealing, clear",
+  "gap": 0.05
+ },
+ {
+  "text": "So the tyre maker Goodrich wanted one million pounds of it, every year. The supplier? Binney and Smith. The people behind Crayola crayons.",
+  "dir": "impressed, punch on 'crayons'",
+  "gap": 0.05
+ },
+ {
+  "text": "But how can soot make rubber strong? Rubber is like tangled noodles. The soot grabs the noodles, so the road can't tear them off easily.",
+  "dir": "explaining, lively",
+  "gap": 0.05
+ },
+ {
+  "text": "Michelin says it made tyres ten times harder to wear out. It also blocks the sunlight that cracks rubber.",
+  "dir": "impressed",
+  "gap": 0.05
+ },
+ {
+  "text": "Here's the twist. Many modern tyres use silica, which comes from sand. But silica blocks electricity, so static can build up in your car.",
+  "dir": "hushed on 'here's the twist', then tense",
+  "gap": 0.05
+ },
+ {
+  "text": "So makers hide a thin black line of carbon rubber in the tread. It carries that static down to the road.",
+  "dir": "amazed, clear",
+  "gap": 0.05
+ },
+ {
+  "text": "So black was never just a colour. It keeps your tyre alive. And if yours is worn down to the little bars in the grooves, change it.",
+  "dir": "warm, firm payoff",
+  "gap": 0.05
+ }
+]
