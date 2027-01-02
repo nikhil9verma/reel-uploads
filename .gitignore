@@ -1,1 +1,2 @@
 pipeline/days/**/*.mp4
+__pycache__/
