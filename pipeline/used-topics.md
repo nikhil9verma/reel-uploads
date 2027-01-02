@@ -87,3 +87,6 @@
 - 2027-01-01: Car tyres used to be white (rubber milk, Kerala ~70%, zinc oxide, Goodrich + Binney & Smith/Crayola, carbon black soot grips rubber chains, 10x wear; twist: silica blocks static, hidden black strip; wear bars)
 - 2027-01-01: You don't need 10,000 steps (1965 Manpo meter, accelerometer weight on springs, 1 bump = 1 step, auto ride fools it; twist: Lancet 2025, 57 studies, ~7,000 steps, 47% lower risk vs 2,000)
 - 2027-01-01: Bubble wrap was wallpaper (1957 shower curtains, greenhouse flop, IBM 1401, cricket-catch cushioning, hidden air barrier; twist: 2015 version that hardly pops, 1 truck = 47)
+- 2027-01-02: The yellow metro tiles are a language (Seiichi Miyake 1960s, friend going blind felt dirt/moss edge, lines = walk, dots = careful, Okayama 1967, grey then yellow, Delhi Metro; twist: footpath tiles lead into trees, poles, manholes)
+- 2027-01-02: Your helmet's foam works only once (Lawrence of Arabia 1935, Dr Hugh Cairns, Army helmets Nov 1941, shell stops but head moves, thermocol/EPS, ~1 ms vs ~6 ms; twist: single use, looks new; 54,122 deaths 2024, ISI mark)
+- 2027-01-02: The top pin of a plug is a key (pen trick, socket shutters, earth pin longer = first in last out, fatter 7 vs 5 mm; twist: plastic top pin on some chargers, square-in-square sign)
