@@ -1,0 +1,57 @@
+[
+ {
+  "text": "Ever pushed a pen into the top hole of a socket, to fit a two-pin plug? You just picked a safety lock.",
+  "dir": "teasing, guilty secret, punch on 'safety lock'",
+  "gap": 0.05
+ },
+ {
+  "text": "Look at the two lower holes. In many sockets, they're shut. There's a little plastic door behind them.",
+  "dir": "curious, leaning in",
+  "gap": 0.05
+ },
+ {
+  "text": "It's there for the hairpin, the key, and the curious two year old.",
+  "dir": "warm, a little worried",
+  "gap": 0.05
+ },
+ {
+  "text": "So what opens the door? The top pin. It's longer, so it goes in first, and pushes the door aside.",
+  "dir": "question, then revealing",
+  "gap": 0.05
+ },
+ {
+  "text": "But that pin has a much bigger job. It's the earth pin. It's joined to the metal body of your fridge, your geyser, your iron.",
+  "dir": "serious, building",
+  "gap": 0.05
+ },
+ {
+  "text": "If a live wire comes loose inside and touches that metal, the current gets an easy path to the ground. And it isn't you.",
+  "dir": "tense, then relief on the last sentence",
+  "gap": 0.05
+ },
+ {
+  "text": "And because it's longer, it connects first, and leaves last. So your protection is ready before the power arrives.",
+  "dir": "impressed, clear",
+  "gap": 0.05
+ },
+ {
+  "text": "Why is it fatter too? So it can't go into the live hole by mistake.",
+  "dir": "quick question, confident answer",
+  "gap": 0.05
+ },
+ {
+  "text": "Here's the twist. On some chargers, that top pin is just plastic. It carries nothing. It's only a key for the door.",
+  "dir": "hushed on 'here's the twist', then amazed",
+  "gap": 0.05
+ },
+ {
+  "text": "That's allowed, because those chargers have extra insulation instead. Look for this sign. A square inside a square.",
+  "dir": "reassuring, clear",
+  "gap": 0.05
+ },
+ {
+  "text": "But your iron, fridge and geyser need the real pin. So never cut it off. And put that pen back in your pocket.",
+  "dir": "firm, warm smile on the last sentence",
+  "gap": 0.05
+ }
+]

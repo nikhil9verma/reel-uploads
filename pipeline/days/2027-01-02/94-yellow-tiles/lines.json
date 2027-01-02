@@ -1,0 +1,57 @@
+[
+ {
+  "text": "The yellow bumpy tiles at the metro are not for grip. They're a language. And you read it with your shoes.",
+  "dir": "gripping, a secret being shared, punch on 'shoes'",
+  "gap": 0.05
+ },
+ {
+  "text": "It began in Japan, in the nineteen sixties. Seiichi Miyake's friend was going blind.",
+  "dir": "quiet, storytelling",
+  "gap": 0.05
+ },
+ {
+  "text": "And his friend told him something strange. Through his shoes, he could still feel where the dirt ended and the moss began.",
+  "dir": "curious, hushed",
+  "gap": 0.05
+ },
+ {
+  "text": "So Miyake spent his own money, and made a floor that feet could read.",
+  "dir": "warm, admiring",
+  "gap": 0.05
+ },
+ {
+  "text": "It has just two main signs. Long lines mean: keep walking, this way.",
+  "dir": "clear, lively",
+  "gap": 0.05
+ },
+ {
+  "text": "Round dots mean: careful! Platform edge, stairs, a turn, or a crossing.",
+  "dir": "alert, warning tone",
+  "gap": 0.05
+ },
+ {
+  "text": "In nineteen sixty seven, they were laid near a school for the blind in Okayama. Today, Delhi Metro has a path of them from the entrance to the train.",
+  "dir": "proud, building",
+  "gap": 0.05
+ },
+ {
+  "text": "But why yellow? The first blocks were actually grey. Yellow came later, because many people with weak eyesight can still see a bright colour.",
+  "dir": "curious question, then explaining",
+  "gap": 0.05
+ },
+ {
+  "text": "Here's the twist. On some Indian footpaths, these tiles lead straight into a tree. Or a pole. Or an open manhole.",
+  "dir": "hushed on 'here's the twist', then shocked, each item heavier",
+  "gap": 0.05
+ },
+ {
+  "text": "Why? One newspaper report said the people laying them thought they were just decoration.",
+  "dir": "disbelief",
+  "gap": 0.05
+ },
+ {
+  "text": "So now you know the language. Don't park on it. Don't stand on it. Because for someone, that yellow line is the map.",
+  "dir": "firm, then warm payoff",
+  "gap": 0.05
+ }
+]

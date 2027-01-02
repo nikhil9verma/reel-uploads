@@ -1,0 +1,57 @@
+[
+ {
+  "text": "In nineteen thirty five, a war hero swerved his motorcycle to avoid two boys. That crash helped put a helmet on your head.",
+  "dir": "gripping, cinematic, slow on the last sentence",
+  "gap": 0.05
+ },
+ {
+  "text": "He was known as Lawrence of Arabia. He had no helmet. Six days later, he was dead.",
+  "dir": "quiet, heavy",
+  "gap": 0.05
+ },
+ {
+  "text": "One of his doctors, Hugh Cairns, couldn't forget it. So he began to study riders with head injuries.",
+  "dir": "determined, storytelling",
+  "gap": 0.05
+ },
+ {
+  "text": "In nineteen forty one, he published his findings. Weeks later, the British Army made helmets compulsory for its riders. And deaths fell.",
+  "dir": "building, proud",
+  "gap": 0.05
+ },
+ {
+  "text": "But most of us get one thing wrong. We think the hard shell does all the saving.",
+  "dir": "conspiratorial",
+  "gap": 0.05
+ },
+ {
+  "text": "In a crash, the shell stops almost instantly. But your head inside is still moving.",
+  "dir": "tense",
+  "gap": 0.05
+ },
+ {
+  "text": "And that's where this comes in. Thermocol. The same kind of stuff that packs your new TV.",
+  "dir": "surprised, playful",
+  "gap": 0.05
+ },
+ {
+  "text": "It gets crushed, and slows your head down. Instead of one millisecond, your head gets about six to stop. That tiny delay can save your life.",
+  "dir": "explaining, amazed, slow on the last sentence",
+  "gap": 0.05
+ },
+ {
+  "text": "Here's the twist. That foam works only once. After a hard crash, it stays crushed. But from outside, the helmet can still look brand new.",
+  "dir": "hushed on 'here's the twist', then warning",
+  "gap": 0.05
+ },
+ {
+  "text": "In twenty twenty four, over fifty four thousand people who were not wearing a helmet died on Indian roads.",
+  "dir": "serious, slow",
+  "gap": 0.05
+ },
+ {
+  "text": "So look for the ISI mark. Lock the strap. And after a crash, replace it. It already did its job.",
+  "dir": "firm, warm payoff",
+  "gap": 0.05
+ }
+]
